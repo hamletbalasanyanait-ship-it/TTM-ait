@@ -1,25 +1,27 @@
 
-import { Routes, Route, Navigate, useLocation } from "react-router-dom";
-import Header from "./components/header/Header";
-import Footer from "./components/footer/Footer";
+import { Routes, Route, useLocation } from "react-router-dom";
+import "./App.css";
 
+// Components
+import Header from "./components/Header/Header";
+import Footer from "./components/Footer/Footer";
+
+// Pages
 import Home from "./pages/Home";
+import Mobile from "./pages/Mobile";
+import Internet from "./pages/Internet";
+import Login from "./pages/Login";
+import GeForce from "./pages/GeForce";
+import ForPhone from "./pages/Forphone";
+import ForHome from "./pages/Forhome";
+import TVCombo from "./pages/TVCombo";
+import TVCosmo from "./pages/TVCosmo";
+import TeamTV from "./pages/TeamTV";
+import FixedPhone from "./pages/FixedPhone";
 import Business from "./pages/Business";
 import Conect from "./pages/Conect";
 import EShop from "./pages/E-shop";
-import ForHome from "./pages/Forhome";
-import ForPhone from "./pages/Forphone";
-import Internet from "./pages/Internet";
-import Mobile from "./pages/Mobile";
-import TVCombo from "./pages/TVCombo";
-import FixedPhone from "./pages/FixedPhone";
-import Login from "./pages/Login";
-import GeForce from "./pages/GeForce";
-import SmsInfo from "./pages/SmsInfo";
-import Entertainment from "./pages/Entertainment";
-import EntertainmentService from "./pages/EntertainmentService";
-
-import "./App.css";
+import Roming from "./pages/Roming";
 
 const Soon = ({ title }) => (
   <h1 style={{ textAlign: "center" }}>{title}</h1>
@@ -27,6 +29,7 @@ const Soon = ({ title }) => (
 
 export default function App() {
   const { pathname } = useLocation();
+
   const isLogin = pathname === "/account" || pathname === "/login";
 
   return (
@@ -36,14 +39,16 @@ export default function App() {
       <main className="app__main">
         <Routes>
           <Route path="/" element={<Home />} />
+
+          {/* Main pages */}
           <Route path="/business" element={<Business />} />
-          <Route path="/business/sms-info" element={<SmsInfo />} />
+          <Route path="/conect" element={<Conect />} />
           <Route path="/eshop" element={<EShop />} />
 
           {/* Tariffs */}
           <Route path="/tariffs" element={<Mobile />} />
           <Route path="/tariffs/mobile" element={<Mobile />} />
-          <Route path="/tariffs/kosmo" element={<ForHome />} />
+          <Route path="/tariffs/kosmo" element={<TVCosmo />} />
           <Route path="/tariffs/combo" element={<TVCombo />} />
           <Route path="/tariffs/fixed" element={<FixedPhone />} />
 
@@ -52,27 +57,28 @@ export default function App() {
           <Route path="/internet/smartphone" element={<ForPhone />} />
           <Route path="/internet/home-kosmo" element={<ForHome />} />
           <Route path="/internet/home-combo" element={<TVCombo />} />
-          <Route path="/internet/computer" element={<Conect />} />
+          <Route path="/internet/computer" element={<Soon title="Internet for computer" />} />
           <Route path="/internet/5g" element={<Soon title="Team 5G" />} />
+
+          {/* Services */}
+          <Route path="/services" element={<Soon title="Services" />} />
+          <Route path="/services/payment" element={<Soon title="Վճարում և համալրում" />} />
+          <Route path="/services/entertainment" element={<Soon title="Զվարճանք" />} />
+          <Route path="/services/security" element={<Soon title="Զանգեր և անվտանգություն" />} />
+          <Route path="/services/fixed" element={<FixedPhone />} />
+          <Route path="/services/teamtv" element={<TeamTV />} />
 
           {/* Other pages */}
           <Route path="/for-phone" element={<ForPhone />} />
           <Route path="/for-home" element={<ForHome />} />
           <Route path="/tv-combo" element={<TVCombo />} />
           <Route path="/tvcombo" element={<TVCombo />} />
-          <Route path="/conect" element={<Conect />} />
-          <Route path="/5g" element={<Soon title="Team 5G" />} />
+          <Route path="/teamtv" element={<TeamTV />} />
           <Route path="/mobile" element={<Mobile />} />
           <Route path="/offers/geforce" element={<GeForce />} />
-          <Route path="/sms-info" element={<SmsInfo />} />
-
-          {/* Entertainment */}
-          <Route path="/entertainment" element={<Entertainment />} />
-          <Route path="/services/entertainment" element={<Entertainment />} />
-          <Route path="/entertainment/:slug" element={<EntertainmentService />} />
-          <Route path="/entertainment/:slug/:id" element={<EntertainmentService />} />
-          <Route path="/offers/mobibattle" element={<Navigate to="/entertainment/mobi-battle" replace />} />
-          <Route path="/offers/koreez" element={<Navigate to="/entertainment/koreez" replace />} />
+          <Route path="/5g" element={<Soon title="Team 5G" />} />
+          <Route path="/tvcosmo" element={<TVCosmo />} />
+          <Route path="/roming" element={<Roming />} />
 
           {/* Login */}
           <Route path="/account" element={<Login />} />
