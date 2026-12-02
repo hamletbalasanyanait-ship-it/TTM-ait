@@ -21,15 +21,14 @@ import FixedPhone from "./pages/FixedPhone";
 import Business from "./pages/Business";
 import Conect from "./pages/Conect";
 import EShop from "./pages/E-shop";
-import Roming from "./pages/Roming";
-
-const Soon = ({ title }) => (
-  <h1 style={{ textAlign: "center" }}>{title}</h1>
-);
+import ForHome from "./pages/Forhome";
+import ForPhone from "./pages/Forphone";
+import Login from "./pages/Login";
+import "./App.css";
 
 export default function App() {
   const { pathname } = useLocation();
-
+  // the login page has its own logo + footer, so hide the global ones there
   const isLogin = pathname === "/account" || pathname === "/login";
 
   return (
