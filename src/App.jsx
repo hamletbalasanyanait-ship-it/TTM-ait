@@ -1,5 +1,6 @@
 import { Routes, Route, useLocation } from "react-router-dom";
 
+import { Routes, Route, useLocation } from "react-router-dom";
 import "./App.css";
 
 // Components
@@ -25,7 +26,7 @@ const Soon = ({ title }) => (
 
 export default function App() {
   const { pathname } = useLocation();
-  // the login page has its own logo + footer, so hide the global ones there
+
   const isLogin = pathname === "/account" || pathname === "/login";
 
   return (
@@ -38,16 +39,17 @@ export default function App() {
           <Route path="/business" element={<Soon title="Business" />} />
           <Route path="/eshop" element={<Soon title="E-Shop" />} />
 
-          {/* TeamTV */}
-          <Route path="/teamtv" element={<TeamTV />} />
-          <Route path="/services/teamtv" element={<TeamTV />} />
+          {/* Main pages */}
+          <Route path="/business" element={<Business />} />
+          <Route path="/conect" element={<Conect />} />
+          <Route path="/eshop" element={<EShop />} />
 
           {/* Tariffs */}
           <Route path="/tariffs" element={<Mobile />} />
           <Route path="/tariffs/mobile" element={<Mobile />} />
           <Route path="/tariffs/kosmo" element={<TVCosmo />} />
           <Route path="/tariffs/combo" element={<TVCombo />} />
-          <Route path="/tariffs/fixed" element={<Soon title="Fixed phone" />} />
+          <Route path="/tariffs/fixed" element={<FixedPhone />} />
 
           {/* Internet */}
           <Route path="/internet" element={<Internet />} />
@@ -57,21 +59,25 @@ export default function App() {
           <Route path="/internet/computer" element={<Soon title="Internet for computer" />} />
           <Route path="/internet/5g" element={<Soon title="Team 5G" />} />
 
-          {/* Services (placeholders until pages exist) */}
+          {/* Services */}
           <Route path="/services" element={<Soon title="Services" />} />
           <Route path="/services/payment" element={<Soon title="Վճարում և համալրում" />} />
           <Route path="/services/entertainment" element={<Soon title="Զվարճանք" />} />
           <Route path="/services/security" element={<Soon title="Զանգեր և անվտանգություն" />} />
-          <Route path="/services/fixed" element={<Soon title="Ֆիքսված հեռախոսակապ" />} />
+          <Route path="/services/fixed" element={<FixedPhone />} />
+          <Route path="/services/teamtv" element={<TeamTV />} />
 
           {/* Other pages */}
           <Route path="/for-phone" element={<ForPhone />} />
           <Route path="/for-home" element={<ForHome />} />
           <Route path="/tv-combo" element={<TVCombo />} />
           <Route path="/tvcombo" element={<TVCombo />} />
-          <Route path="/5g" element={<Soon title="Team 5G" />} />
+          <Route path="/teamtv" element={<TeamTV />} />
           <Route path="/mobile" element={<Mobile />} />
           <Route path="/offers/geforce" element={<GeForce />} />
+          <Route path="/5g" element={<Soon title="Team 5G" />} />
+          <Route path="/tvcosmo" element={<TVCosmo />} />
+          <Route path="/roming" element={<Roming />} />
 
           {/* Bonus */}
           <Route path="/offers/bonus" element={<Bonus />} />
