@@ -21,9 +21,8 @@ import FixedPhone from "./pages/FixedPhone";
 import Business from "./pages/Business";
 import Conect from "./pages/Conect";
 import EShop from "./pages/E-shop";
-import ForHome from "./pages/Forhome";
-import ForPhone from "./pages/Forphone";
-import Login from "./pages/Login";
+import Roming from "./pages/Roming";
+
 import "./App.css";
 
 export default function App() {
@@ -56,14 +55,10 @@ export default function App() {
           <Route path="/internet/smartphone" element={<ForPhone />} />
           <Route path="/internet/home-kosmo" element={<ForHome />} />
           <Route path="/internet/home-combo" element={<TVCombo />} />
-          <Route path="/internet/computer" element={<Soon title="Internet for computer" />} />
-          <Route path="/internet/5g" element={<Soon title="Team 5G" />} />
+          
+
 
           {/* Services */}
-          <Route path="/services" element={<Soon title="Services" />} />
-          <Route path="/services/payment" element={<Soon title="Վճարում և համալրում" />} />
-          <Route path="/services/entertainment" element={<Soon title="Զվարճանք" />} />
-          <Route path="/services/security" element={<Soon title="Զանգեր և անվտանգություն" />} />
           <Route path="/services/fixed" element={<FixedPhone />} />
           <Route path="/services/teamtv" element={<TeamTV />} />
 
@@ -75,7 +70,6 @@ export default function App() {
           <Route path="/teamtv" element={<TeamTV />} />
           <Route path="/mobile" element={<Mobile />} />
           <Route path="/offers/geforce" element={<GeForce />} />
-          <Route path="/5g" element={<Soon title="Team 5G" />} />
           <Route path="/tvcosmo" element={<TVCosmo />} />
           <Route path="/roming" element={<Roming />} />
 
