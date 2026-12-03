@@ -1,10 +1,11 @@
+import { Routes, Route, useLocation } from "react-router-dom";
 
 import { Routes, Route, useLocation } from "react-router-dom";
 import "./App.css";
 
 // Components
-import Header from "./components/Header/Header";
-import Footer from "./components/Footer/Footer";
+import Header from "./components/header/Header";
+import Footer from "./components/footer/Footer";
 
 // Pages
 import Home from "./pages/Home";
@@ -17,11 +18,7 @@ import ForHome from "./pages/Forhome";
 import TVCombo from "./pages/TVCombo";
 import TVCosmo from "./pages/TVCosmo";
 import TeamTV from "./pages/TeamTV";
-import FixedPhone from "./pages/FixedPhone";
-import Business from "./pages/Business";
-import Conect from "./pages/Conect";
-import EShop from "./pages/E-shop";
-import Roming from "./pages/Roming";
+import Bonus from "./pages/bonus";
 
 import "./App.css";
 
@@ -37,6 +34,8 @@ export default function App() {
       <main className="app__main">
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/business" element={<Soon title="Business" />} />
+          <Route path="/eshop" element={<Soon title="E-Shop" />} />
 
           {/* Main pages */}
           <Route path="/business" element={<Business />} />
@@ -72,6 +71,10 @@ export default function App() {
           <Route path="/offers/geforce" element={<GeForce />} />
           <Route path="/tvcosmo" element={<TVCosmo />} />
           <Route path="/roming" element={<Roming />} />
+
+          {/* Bonus */}
+          <Route path="/offers/bonus" element={<Bonus />} />
+          <Route path="/bonus" element={<Bonus />} />
 
           {/* Login */}
           <Route path="/account" element={<Login />} />
