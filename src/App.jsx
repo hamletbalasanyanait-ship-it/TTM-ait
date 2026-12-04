@@ -91,6 +91,10 @@ export default function App() {
           <Route path="/5g" element={<Soon title="Team 5G" />} />
           <Route path="/tvcosmo" element={<TVCosmo />} />
           <Route path="/roming" element={<Roming />} />
+
+          {/* SMS-ինֆո */}
+          <Route path="/sms-info" element={<SmsInfo />} />
+          <Route path="/business/sms-info" element={<SmsInfo />} />
           <Route path="/koreez" element={<Koreez />} />
 
           {/* MobiBattle */}
