@@ -19,3 +19,13 @@ uses `rm-*`), so nothing collides. Header and Footer are rendered globally in
 | `UsefulInfo.jsx` | «Օգտակար տեղեկատվություն» (2 cards) |
 | `Faq.jsx` | «Հաճախ տրվող հարցեր» accordion |
 | `data/*.js` | all texts, prices and links - edit them here |
+
+## Routes
+
+- `/roaming`
+- `/roaming/roaming` (the header entry **Ռոումինգ → Ռոումինգ**)
+
+The older `Roming.jsx` page stays untouched on `/roming`.
+
+Scroll-reveal animation is reused from `../business/Reveal`.
+Detail links («Մանրամասն», package pages) point to the original site for now.
