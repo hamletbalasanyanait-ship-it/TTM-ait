@@ -70,3 +70,26 @@
 .roam-faq__item.is-open .roam-faq__inner {
   padding-bottom: 26px;
 }
+
+.roam-faq__lead {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.roam-faq__block {
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px dashed var(--roam-line);
+}
+
+.roam-faq__block h4 {
+  margin-bottom: 8px;
+  font-size: 17px;
+  color: var(--roam-navy);
+}
+
+.roam-faq__block p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--roam-text);
+}
