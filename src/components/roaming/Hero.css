@@ -39,3 +39,22 @@
   font-size: clamp(32px, 5.2vw, 54px);
   line-height: 1.12;
 }
+
+/* ---------- globe ---------- */
+.roam-hero__art {
+  display: none;
+  justify-content: center;
+}
+
+.roam-globe {
+  width: min(100%, 300px);
+  fill: rgba(255, 255, 255, 0.05);
+  stroke: rgba(255, 255, 255, 0.55);
+  stroke-width: 1.6;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.35));
+  animation: roam-spin 28s linear infinite;
+}
+
+@keyframes roam-spin {
+  to { transform: rotate(360deg); }
+}
