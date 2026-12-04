@@ -87,3 +87,22 @@
   0%, 100% { transform: translate(0, 0) rotate(-6deg); }
   50% { transform: translate(-10px, -12px) rotate(4deg); }
 }
+
+@media (min-width: 768px) {
+  .roam-hero__inner {
+    grid-template-columns: 1.2fr 0.8fr;
+    min-height: 400px;
+  }
+
+  .roam-hero__art {
+    display: flex;
+  }
+}
+
+@media (max-width: 767px) {
+  .roam-hero__inner {
+    min-height: 260px;
+    padding-top: 36px;
+    padding-bottom: 40px;
+  }
+}
