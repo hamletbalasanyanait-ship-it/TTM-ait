@@ -28,6 +28,21 @@ function Item({ item, open, onToggle }) {
       >
         <div className="roam-faq__inner">
           <p className="roam-faq__lead">{item.lead}</p>
+
+          {item.blocks.map((block) => (
+            <div className="roam-faq__block" key={block.title}>
+              <h4>{block.title}</h4>
+              {block.text && <p>{block.text}</p>}
+              {block.items && (
+                <ul>
+                  {block.items.map((li) => (
+                    <li key={li}>{li}</li>
+                  ))}
+                </ul>
+              )}
+              {block.after && <p>{block.after}</p>}
+            </div>
+          ))}
         </div>
       </div>
     </div>
