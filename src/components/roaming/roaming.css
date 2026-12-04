@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;500;700;800&display=swap");
+
+/* Every roaming style is scoped under .roam / .roam-* so it never
+   collides with the other pages' CSS (the old Roming page uses rm-*). */
+.roam {
+  --roam-navy: #0b3b66;
+  --roam-navy-dark: #06304f;
+  --roam-red: #f0473e;
+  --roam-cyan: #3fd0d8;
+  --roam-text: #0b2a45;
+  --roam-muted: #6a7f92;
+  --roam-line: #dbe3ea;
+  --roam-soft: #f3f5f7;
+  --roam-radius: 18px;
+  --roam-max: 1140px;
+}
