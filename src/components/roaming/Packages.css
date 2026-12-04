@@ -63,3 +63,29 @@
   border-color: rgba(63, 208, 216, 0.8);
   box-shadow: 0 18px 38px rgba(11, 59, 102, 0.14);
 }
+
+@media (min-width: 560px) {
+  .roam-pk__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .roam-pk__grid {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+  }
+
+  .roam-pk__grid > li {
+    grid-column: span 2;
+  }
+
+  /* 5 cards: the last two are centered on the second row */
+  .roam-pk__grid > li:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+
+  .roam-pk__grid > li:nth-child(5) {
+    grid-column: 4 / span 2;
+  }
+}
