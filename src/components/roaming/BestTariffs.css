@@ -2,3 +2,15 @@
   max-width: 860px;
   margin: 0 auto;
 }
+
+.roam-bt__flags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.roam-bt__flags svg {
+  border-radius: 4px;
+  box-shadow: 0 0 0 1px rgba(11, 42, 69, 0.18), 0 4px 10px rgba(11, 42, 69, 0.12);
+}
