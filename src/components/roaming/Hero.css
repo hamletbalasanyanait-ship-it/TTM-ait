@@ -4,3 +4,22 @@
   color: #fff;
   background: var(--roam-navy);
 }
+
+.roam-hero {
+  background:
+    radial-gradient(60% 90% at 85% 15%, rgba(63, 208, 216, 0.32), transparent 70%),
+    radial-gradient(50% 80% at 5% 100%, rgba(240, 71, 62, 0.22), transparent 70%),
+    linear-gradient(135deg, var(--roam-navy-dark), var(--roam-navy));
+}
+
+.roam-hero__inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 24px;
+  min-height: 320px;
+  padding-top: 48px;
+  padding-bottom: 52px;
+}
