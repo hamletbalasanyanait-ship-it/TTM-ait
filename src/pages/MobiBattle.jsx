@@ -1,6 +1,5 @@
-
 import { useState } from "react";
-import "./mobibattle.css";
+import "./MobiBattle.css";
 
 const games = [
   {
