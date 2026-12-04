@@ -1,0 +1,7 @@
+.roam-table {
+  overflow: hidden;
+  border-radius: var(--roam-radius);
+  background: #fff;
+  border: 1px solid var(--roam-line);
+  box-shadow: 0 10px 28px rgba(11, 59, 102, 0.08);
+}
