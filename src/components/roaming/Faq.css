@@ -4,3 +4,20 @@
   max-width: 860px;
   margin: 0 auto;
 }
+
+.roam-faq__item {
+  border-radius: var(--roam-radius);
+  background: #fff;
+  border: 1px solid var(--roam-line);
+  box-shadow: 0 8px 24px rgba(11, 59, 102, 0.06);
+  transition: box-shadow 0.25s ease;
+}
+
+.roam-faq__item.is-open {
+  box-shadow: 0 14px 32px rgba(11, 59, 102, 0.12);
+}
+
+.roam-faq__item h3 {
+  font-size: 18px;
+  color: var(--roam-navy);
+}
