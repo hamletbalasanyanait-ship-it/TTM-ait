@@ -28,3 +28,12 @@ export function IconInternet() {
     </svg>
   );
 }
+
+export function IconSmsBubble() {
+  return (
+    <svg {...base}>
+      <path d="M8 10h32a2 2 0 0 1 2 2v20a2 2 0 0 1-2 2H22l-8 7v-7H8a2 2 0 0 1-2-2V12a2 2 0 0 1 2-2Z" />
+      <path d="M15 20h18M15 26h11" />
+    </svg>
+  );
+}
