@@ -69,10 +69,7 @@ export default function App() {
             path="/services/payment"
             element={<Soon title="Վճարում և համալրում" />}
           />
-          <Route
-            path="/services/entertainment"
-            element={<Soon title="Զվարճանք" />}
-          />
+          <Route path="/services/entertainment" element={<Entertainment />} />
           <Route
             path="/services/security"
             element={<Soon title="Զանգեր և անվտանգություն" />}
