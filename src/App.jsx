@@ -21,7 +21,14 @@ import Business from "./pages/Business";
 import Conect from "./pages/Conect";
 import EShop from "./pages/E-shop";
 import Roming from "./pages/Roming";
+<<<<<<< HEAD
 import Koreez from "./pages/Koreez";
+=======
+
+const Soon = ({ title }) => (
+  <h1 style={{ textAlign: "center" }}>{title}</h1>
+);
+>>>>>>> b48241a95f3a0fae484f614c39bdb44a06506eea
 
 export default function App() {
   const { pathname } = useLocation();
@@ -55,6 +62,10 @@ export default function App() {
           <Route path="/internet/home-combo" element={<TVCombo />} />
 
           {/* Services */}
+          <Route path="/services" element={<Soon title="Services" />} />
+          <Route path="/services/payment" element={<Soon title="Վճարում և համալրում" />} />
+          <Route path="/services/entertainment" element={<Soon title="Զվարճանք" />} />
+          <Route path="/services/security" element={<Soon title="Զանգեր և անվտանգություն" />} />
           <Route path="/services/fixed" element={<FixedPhone />} />
           <Route path="/services/teamtv" element={<TeamTV />} />
           <Route path="/services/koreez" element={<Koreez />} />
@@ -67,7 +78,11 @@ export default function App() {
           <Route path="/teamtv" element={<TeamTV />} />
           <Route path="/mobile" element={<Mobile />} />
           <Route path="/offers/geforce" element={<GeForce />} />
+<<<<<<< HEAD
           <Route path="/offers/koreez" element={<Koreez />} />
+=======
+          <Route path="/5g" element={<Soon title="Team 5G" />} />
+>>>>>>> b48241a95f3a0fae484f614c39bdb44a06506eea
           <Route path="/tvcosmo" element={<TVCosmo />} />
           <Route path="/roming" element={<Roming />} />
           <Route path="/koreez" element={<Koreez />} />
