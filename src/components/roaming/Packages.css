@@ -23,3 +23,23 @@
   box-shadow: 0 8px 24px rgba(11, 59, 102, 0.07);
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
+
+.roam-pk__name {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--roam-muted);
+}
+
+.roam-pk__size {
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--roam-navy);
+}
+
+.roam-pk__note {
+  font-size: 13px;
+  color: var(--roam-muted);
+}
