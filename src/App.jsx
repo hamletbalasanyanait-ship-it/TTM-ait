@@ -1,4 +1,3 @@
-
 import { Routes, Route, useLocation } from "react-router-dom";
 import "./App.css";
 
@@ -22,8 +21,7 @@ import Business from "./pages/Business";
 import Conect from "./pages/Conect";
 import EShop from "./pages/E-shop";
 import Roming from "./pages/Roming";
-
-import "./App.css";
+import Koreez from "./pages/Koreez";
 
 export default function App() {
   const { pathname } = useLocation();
@@ -55,12 +53,11 @@ export default function App() {
           <Route path="/internet/smartphone" element={<ForPhone />} />
           <Route path="/internet/home-kosmo" element={<ForHome />} />
           <Route path="/internet/home-combo" element={<TVCombo />} />
-          
-
 
           {/* Services */}
           <Route path="/services/fixed" element={<FixedPhone />} />
           <Route path="/services/teamtv" element={<TeamTV />} />
+          <Route path="/services/koreez" element={<Koreez />} />
 
           {/* Other pages */}
           <Route path="/for-phone" element={<ForPhone />} />
@@ -72,6 +69,7 @@ export default function App() {
           <Route path="/offers/geforce" element={<GeForce />} />
           <Route path="/tvcosmo" element={<TVCosmo />} />
           <Route path="/roming" element={<Roming />} />
+          <Route path="/koreez" element={<Koreez />} />
 
           {/* Login */}
           <Route path="/account" element={<Login />} />
