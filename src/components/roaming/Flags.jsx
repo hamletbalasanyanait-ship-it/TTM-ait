@@ -10,3 +10,13 @@ export function FlagIt() {
     </svg>
   );
 }
+
+export function FlagRu() {
+  return (
+    <svg {...size}>
+      <rect width="44" height="10" fill="#fff" />
+      <rect y="10" width="44" height="10" fill="#0039a6" />
+      <rect y="20" width="44" height="10" fill="#d52b1e" />
+    </svg>
+  );
+}
