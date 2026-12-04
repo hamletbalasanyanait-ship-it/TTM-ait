@@ -3,3 +3,21 @@
   grid-template-columns: 1fr;
   gap: 28px;
 }
+
+.roam-ft__item {
+  padding: 8px 16px;
+  text-align: center;
+}
+
+.roam-ft__icon {
+  display: inline-grid;
+  place-items: center;
+  width: 92px;
+  height: 92px;
+  margin-bottom: 22px;
+  border-radius: 50%;
+  color: var(--roam-navy);
+  background: radial-gradient(circle at 30% 25%, #ffffff, #cdeff2);
+  box-shadow: inset 0 0 0 1px rgba(63, 208, 216, 0.55), 0 0 0 9px rgba(63, 208, 216, 0.14);
+  transition: transform 0.35s ease, color 0.25s ease, background 0.25s ease;
+}
