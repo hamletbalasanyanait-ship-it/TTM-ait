@@ -57,3 +57,25 @@
   font-weight: 800;
   color: var(--roam-red);
 }
+
+.roam-table__note {
+  padding: 16px 24px 20px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--roam-muted);
+  background: var(--roam-soft);
+  border-top: 1px solid var(--roam-line);
+}
+
+@media (max-width: 559px) {
+  .roam-table__head,
+  .roam-table__row,
+  .roam-table__note {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .roam-table__row dt {
+    font-size: 15px;
+  }
+}
