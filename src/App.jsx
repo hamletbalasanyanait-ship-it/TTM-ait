@@ -92,6 +92,10 @@ export default function App() {
           <Route path="/tvcosmo" element={<TVCosmo />} />
           <Route path="/roming" element={<Roming />} />
 
+          {/* Ռոումինգ (full page rebuilt from the original site) */}
+          <Route path="/roaming" element={<Roaming />} />
+          <Route path="/roaming/roaming" element={<Roaming />} />
+
           {/* SMS-ինֆո */}
           <Route path="/sms-info" element={<SmsInfo />} />
           <Route path="/business/sms-info" element={<SmsInfo />} />
