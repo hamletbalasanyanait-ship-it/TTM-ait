@@ -106,3 +106,10 @@
     padding-bottom: 40px;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .roam-globe,
+  .roam-plane {
+    animation: none;
+  }
+}
