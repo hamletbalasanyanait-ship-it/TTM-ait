@@ -19,4 +19,26 @@ export const packages = [
     price: "5000",
     href: `${BASE}/roaming-package-1000/1841`,
   },
+  {
+    id: "gb15",
+    name: "Ռոումինգ փաթեթ",
+    size: "15 ԳԲ",
+    price: "12000",
+    href: `${BASE}/roaming-package-3000/2368/`,
+  },
+  {
+    id: "gb30",
+    name: "Ռոումինգ փաթեթ",
+    size: "30 ԳԲ",
+    price: "20000",
+    href: `${BASE}/roaming-package-6000/2379/`,
+  },
+  {
+    id: "gb1-ru-ge",
+    name: "Ռոումինգ փաթեթ",
+    size: "1 ԳԲ",
+    note: "(Ռուսաստան, Վրաստան)",
+    price: "500",
+    href: `${BASE}/roaming-package-1-gb/2340`,
+  },
 ];
