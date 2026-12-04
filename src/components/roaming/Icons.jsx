@@ -37,3 +37,12 @@ export function IconSmsBubble() {
     </svg>
   );
 }
+
+export function IconPlane() {
+  return (
+    <svg {...base}>
+      <path d="M44 6 4 21l14 6 6 14 20-35Z" />
+      <path d="M18 27 44 6" />
+    </svg>
+  );
+}
