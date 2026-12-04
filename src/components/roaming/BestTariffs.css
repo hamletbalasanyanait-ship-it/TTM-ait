@@ -29,3 +29,11 @@
   font-size: 14px;
   color: var(--roam-muted);
 }
+
+.roam-bt__flags svg {
+  transition: transform 0.25s ease;
+}
+
+.roam-bt__flags svg:hover {
+  transform: translateY(-3px) rotate(-3deg);
+}
