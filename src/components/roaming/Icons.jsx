@@ -19,3 +19,12 @@ export function IconCall() {
     </svg>
   );
 }
+
+export function IconInternet() {
+  return (
+    <svg {...base}>
+      <circle cx="24" cy="24" r="17" />
+      <path d="M7 24h34M24 7c5 5 7 11 7 17s-2 12-7 17c-5-5-7-11-7-17s2-12 7-17Z" />
+    </svg>
+  );
+}
