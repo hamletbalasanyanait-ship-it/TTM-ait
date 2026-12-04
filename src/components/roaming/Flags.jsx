@@ -20,3 +20,19 @@ export function FlagRu() {
     </svg>
   );
 }
+
+export function FlagGe() {
+  return (
+    <svg {...size}>
+      <rect width="44" height="30" fill="#fff" />
+      <rect x="19" width="6" height="30" fill="#ff0000" />
+      <rect y="12" width="44" height="6" fill="#ff0000" />
+      <g fill="#ff0000">
+        <path d="M8 4h2v4h4v2h-4v4H8v-4H4V8h4z" transform="scale(.8) translate(2 2)" />
+        <path d="M8 4h2v4h4v2h-4v4H8v-4H4V8h4z" transform="scale(.8) translate(41 2)" />
+        <path d="M8 4h2v4h4v2h-4v4H8v-4H4V8h4z" transform="scale(.8) translate(2 21)" />
+        <path d="M8 4h2v4h4v2h-4v4H8v-4H4V8h4z" transform="scale(.8) translate(41 21)" />
+      </g>
+    </svg>
+  );
+}
