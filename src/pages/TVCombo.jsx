@@ -140,23 +140,8 @@ export default function TVCombo() {
 
   return (
     <div className="tvc">
-      <div className="tvc__hero">
-        <div className="tvc__hero-content">
-          <span className="tvc__hero-label">
-            TEAM TELECOM ARMENIA
-          </span>
-
-          <h1>ԿՈՄԲՈ</h1>
-
-          <p>
-            Ինտերնետ, հեռուստատեսություն և բջջային կապ՝ մեկ փաթեթում
-          </p>
-
-          <a href="#tvc-packages" className="tvc__hero-btn">
-            Տեսնել փաթեթը <span>→</span>
-          </a>
-        </div>
-      </div>
+      {/* Hero image without text */}
+      <div className="tvc__hero"></div>
 
       <div className="tvc__container">
         <div className="tvc__cats">

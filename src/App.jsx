@@ -94,6 +94,7 @@ export default function App() {
 
           {/* MobiBattle */}
           <Route path="/mobibattle" element={<MobiBattle />} />
+          <Route path="/offers/mobibattle" element={<MobiBattle />} />
 
           {/* Login */}
           <Route path="/account" element={<Login />} />
