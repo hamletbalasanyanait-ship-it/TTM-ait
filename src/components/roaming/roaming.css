@@ -75,3 +75,22 @@
     padding: 72px 0;
   }
 }
+
+/* ---------- section heading ---------- */
+.roam-title {
+  margin-bottom: 40px;
+  text-align: center;
+  font-size: clamp(24px, 3.2vw, 34px);
+  line-height: 1.2;
+  color: var(--roam-navy);
+}
+
+.roam-title::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin: 12px auto 0;
+  border-radius: 4px;
+  background: var(--roam-red);
+}
