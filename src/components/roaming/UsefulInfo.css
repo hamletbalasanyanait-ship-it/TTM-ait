@@ -46,3 +46,19 @@
 .roam-info__more svg {
   transition: transform 0.25s ease;
 }
+
+.roam-info__card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 22px 40px rgba(6, 48, 79, 0.34);
+}
+
+.roam-info__card:hover .roam-info__more svg {
+  transform: translateX(5px);
+}
+
+@media (min-width: 768px) {
+  .roam-info__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+}
