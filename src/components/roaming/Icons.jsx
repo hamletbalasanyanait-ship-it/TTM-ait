@@ -46,3 +46,12 @@ export function IconPlane() {
     </svg>
   );
 }
+
+export function IconSignal() {
+  return (
+    <svg {...base}>
+      <path d="M6 18a26 26 0 0 1 36 0M12 25a17 17 0 0 1 24 0M18 32a8 8 0 0 1 12 0" />
+      <circle cx="24" cy="39" r="2" fill="currentColor" />
+    </svg>
+  );
+}
