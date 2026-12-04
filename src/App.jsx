@@ -25,6 +25,7 @@ import Roming from "./pages/Roming";
 import Koreez from "./pages/Koreez";
 import MobiBattle from "./pages/MobiBattle";
 import SmsInfo from "./pages/SmsInfo";
+import Roaming from "./pages/Roaming";
 import Entertainment from "./pages/Entertainment";
 import EntertainmentService from "./pages/EntertainmentService";
 
