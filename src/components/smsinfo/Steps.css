@@ -1,0 +1,93 @@
+.sms-steps__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.sms-steps__grid {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sms-steps__reveal,
+.sms-step {
+  height: 100%;
+}
+
+.sms-step {
+  position: relative;
+  overflow: hidden;
+  padding: 0 0 28px;
+  border-radius: var(--sms-radius);
+  background: #fff;
+  border: 1px solid var(--sms-line);
+  box-shadow: 0 8px 24px rgba(11, 59, 102, 0.07);
+}
+
+.sms-step__num {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 20px;
+  font-weight: 800;
+  color: #fff;
+  background: linear-gradient(135deg, var(--sms-red), #ff7a52);
+  box-shadow: 0 8px 18px rgba(240, 71, 62, 0.4);
+}
+
+.sms-step h3 {
+  margin-bottom: 10px;
+  font-size: 19px;
+  line-height: 1.3;
+  color: var(--sms-navy);
+}
+
+.sms-step p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--sms-muted);
+}
+
+@media (min-width: 900px) {
+  .sms-steps__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+}
+
+.sms-step__media {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 150px;
+  margin-bottom: 22px;
+  color: rgba(255, 255, 255, 0.92);
+  background:
+    radial-gradient(60% 90% at 80% 10%, rgba(63, 208, 216, 0.45), transparent 70%),
+    linear-gradient(135deg, var(--sms-navy), var(--sms-card));
+}
+
+.sms-step__media svg {
+  width: 64px;
+  height: 64px;
+}
+
+.sms-step h3,
+.sms-step p {
+  padding: 0 24px;
+}
+
+.sms-step {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.sms-step:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 38px rgba(11, 59, 102, 0.14);
+}

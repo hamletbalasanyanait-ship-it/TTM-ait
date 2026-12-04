@@ -1,0 +1,1082 @@
+
+/* =========================================
+   MOBIBATTLE - COMPLETE PAGE CSS
+   Team Telecom Armenia
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+.mobibattle {
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  color: #003e59;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.mobibattle button {
+  font-family: inherit;
+}
+
+.mb-container {
+  width: min(1180px, 90%);
+  margin: 0 auto;
+}
+
+.mb-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 75px;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.mb-hero {
+  min-height: 650px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 80% 25%, #087da7 0%, transparent 35%),
+    linear-gradient(120deg, #001e35, #003e59 55%, #005b7d);
+}
+
+.mb-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(0, 20, 38, 0.4), transparent),
+    radial-gradient(circle at 20% 80%, #ed354825, transparent 40%);
+}
+
+.mb-light {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(5px);
+  pointer-events: none;
+}
+
+.mb-light-one {
+  width: 300px;
+  height: 300px;
+  top: -100px;
+  right: 10%;
+  background: #ed354820;
+}
+
+.mb-light-two {
+  width: 250px;
+  height: 250px;
+  bottom: -100px;
+  left: 25%;
+  background: #00a6d620;
+}
+
+.mb-hero-inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 60px;
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+
+.mb-hero-card {
+  max-width: 570px;
+  animation: mbFadeUp 0.9s ease both;
+}
+
+.mb-eyebrow {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #ed3548;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  line-height: 1.6;
+}
+
+.mb-hero-card .mb-eyebrow {
+  color: #ff8791;
+}
+
+.mb-hero-card h1 {
+  margin: 0 0 18px;
+  color: #ffffff;
+  font-size: clamp(48px, 7vw, 88px);
+  line-height: 1.05;
+  font-weight: 900;
+  letter-spacing: -3px;
+}
+
+.mb-hero-card p {
+  margin: 0 0 32px;
+  color: #e8f6ff;
+  font-size: clamp(20px, 2.5vw, 26px);
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.mb-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 15px 34px;
+  border: 2px solid #ed3548;
+  border-radius: 40px;
+  background: #ed3548;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.mb-button:hover {
+  background: transparent;
+  color: #ffffff;
+  border-color: #ffffff;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px #00000025;
+}
+
+.mb-hero-picture {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: mbFadeIn 1.1s ease both;
+}
+
+/* PHONE ILLUSTRATION */
+
+.mb-phone-art {
+  width: 280px;
+  min-height: 390px;
+  margin: auto;
+  padding: 28px 20px;
+  position: relative;
+  overflow: hidden;
+  border: 8px solid #102d43;
+  border-radius: 42px;
+  background: linear-gradient(145deg, #ed3548 0%, #ff6470 45%, #003e59 100%);
+  box-shadow:
+    0 30px 60px rgba(0, 35, 60, 0.3),
+    inset 0 0 25px rgba(255, 255, 255, 0.15);
+  text-align: center;
+  transform: rotate(4deg);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.mb-phone-art:hover {
+  transform: rotate(0deg) translateY(-10px);
+  box-shadow: 0 35px 70px rgba(0, 35, 60, 0.4);
+}
+
+.mb-phone-top {
+  width: 75px;
+  height: 18px;
+  margin: 0 auto 35px;
+  border-radius: 20px;
+  background: #102d43;
+}
+
+.mb-phone-art > span {
+  display: block;
+  font-size: 75px;
+  margin-bottom: 12px;
+  filter: drop-shadow(0 8px 10px #001d3540);
+}
+
+.mb-phone-art h2 {
+  margin: 10px 0 20px;
+  color: white;
+  font-size: 29px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  line-height: 1.2;
+}
+
+.mb-phone-games {
+  padding: 22px 8px;
+  border: 1px solid #ffffff50;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  font-size: 35px;
+}
+
+.mb-phone-art p {
+  margin-top: 20px;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* =========================================
+   ABOUT
+========================================= */
+
+.mb-about {
+  padding: 110px 0;
+  background: #ffffff;
+}
+
+.mb-about-image {
+  width: 100%;
+}
+
+.mb-about-art {
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 20% 20%, #ffffff 0%, transparent 30%),
+    linear-gradient(135deg, #d9f0ff, #b9d8ed 50%, #edf3ff);
+}
+
+.mb-about-phone {
+  width: 220px;
+  padding: 20px;
+  border: 9px solid #102d43;
+  border-radius: 34px;
+  background: linear-gradient(140deg, #ed3548, #ff7780 50%, #087da7);
+  text-align: center;
+  transform: rotate(-8deg);
+  box-shadow: 0 25px 45px rgba(0, 62, 89, 0.25);
+  transition: transform 0.4s ease;
+  z-index: 2;
+}
+
+.mb-about-phone:hover {
+  transform: rotate(0deg) scale(1.04);
+}
+
+.mb-about-phone .mb-phone-top {
+  margin-bottom: 20px;
+}
+
+.mb-about-phone > span {
+  font-size: 60px;
+}
+
+.mb-about-phone h3 {
+  margin: 15px 0;
+  color: white;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.mb-app-icons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.mb-app-icons span {
+  padding: 12px;
+  border: 1px solid #ffffff55;
+  border-radius: 14px;
+  background: #ffffff35;
+  font-size: 25px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.mb-app-icons span:hover {
+  transform: translateY(-5px);
+  background: #ffffff65;
+}
+
+.mb-question {
+  position: absolute;
+  top: 15px;
+  left: 30px;
+  color: #ed3548;
+  font-size: 100px;
+  font-weight: 900;
+  opacity: 0.8;
+  animation: mbFloat 4s ease-in-out infinite;
+}
+
+.mb-game-ball {
+  position: absolute;
+  bottom: 10px;
+  right: 30px;
+  font-size: 65px;
+  animation: mbFloat 3s ease-in-out infinite;
+}
+
+.mb-about-text h2,
+.mb-games-text h2,
+.mb-prizes-text h2 {
+  margin: 10px 0 22px;
+  color: #003e59;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.mb-about-text p,
+.mb-prizes-text > p {
+  margin: 0 0 28px;
+  color: #526878;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.mb-outline-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  padding: 14px 25px;
+  border: 2px solid #ed3548;
+  border-radius: 30px;
+  background: transparent;
+  color: #ed3548;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.mb-outline-button:hover {
+  background: #ed3548;
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   GAMES
+========================================= */
+
+.mb-games {
+  padding: 110px 0;
+  background: #f4f9fc;
+}
+
+.mb-games-layout {
+  grid-template-columns: 1.1fr 0.9fr;
+}
+
+.mb-game-list {
+  margin-top: 35px;
+}
+
+.mb-game-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 27px;
+  padding: 18px;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px #003e5908;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mb-game-item:hover {
+  transform: translateX(7px);
+  box-shadow: 0 12px 30px #003e5915;
+}
+
+.mb-game-icon {
+  min-width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 17px;
+  background: #e9f5fa;
+  font-size: 28px;
+}
+
+.mb-game-number {
+  color: #ed3548;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.mb-game-item h3 {
+  margin: 5px 0 8px;
+  color: #003e59;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.mb-game-item p {
+  margin: 0;
+  color: #657987;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* GAMES ART */
+
+.mb-games-art {
+  min-height: 440px;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 50% 40%, #ed3548 0%, transparent 40%),
+    linear-gradient(135deg, #003e59, #087da7 55%, #001e35);
+  text-align: center;
+  box-shadow: 0 25px 55px #003e5920;
+}
+
+.mb-games-art > span {
+  display: inline-block;
+  font-size: 65px;
+  filter: drop-shadow(0 12px 15px #00172c60);
+  animation: mbFloat 3s infinite ease-in-out;
+}
+
+.mb-games-art > span:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+.mb-games-art > span:nth-child(3) {
+  animation-delay: 0.8s;
+}
+
+.mb-games-art-title {
+  width: 100%;
+  max-width: 350px;
+  padding: 25px;
+  border: 1px solid #ffffff45;
+  border-radius: 22px;
+  background: rgba(0, 30, 53, 0.65);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 15px 35px #00172c40;
+}
+
+.mb-games-art-title h2 {
+  margin: 0 0 12px;
+  color: white;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.mb-games-art-title p {
+  margin: 0;
+  color: #e4f4ff;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   PRIZES
+========================================= */
+
+.mb-prizes {
+  padding: 110px 0;
+  background: #ffffff;
+}
+
+.mb-prizes-text > p {
+  max-width: 520px;
+}
+
+.mb-prize-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.mb-prize-tags span {
+  padding: 12px 17px;
+  border: 1px solid #dcebf2;
+  border-radius: 30px;
+  background: #eaf5fa;
+  color: #003e59;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.mb-prize-tags span:hover {
+  background: #003e59;
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* PRIZES ART */
+
+.mb-prizes-art {
+  min-height: 380px;
+  padding: 35px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at center, #ed3548 0%, transparent 55%),
+    linear-gradient(135deg, #003e59, #00658a);
+  text-align: center;
+}
+
+.mb-prize-circle {
+  width: 135px;
+  height: 135px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #ffffff70;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.17);
+  font-size: 75px;
+  box-shadow: 0 0 45px #ffffff40;
+  animation: mbFloat 3s ease-in-out infinite;
+}
+
+.mb-prize-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.mb-prize-items span {
+  min-width: 65px;
+  padding: 15px;
+  border: 1px solid #ffffff40;
+  border-radius: 18px;
+  background: #ffffff25;
+  font-size: 30px;
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s ease;
+}
+
+.mb-prize-items span:hover {
+  transform: translateY(-8px) scale(1.08);
+}
+
+.mb-prizes-art h2 {
+  margin: 0;
+  color: white;
+  font-size: 38px;
+  font-weight: 900;
+  text-shadow: 0 4px 15px #00172c70;
+}
+
+/* =========================================
+   FAQ
+========================================= */
+
+.mb-faq {
+  padding: 110px 0;
+  background: #f4f9fc;
+}
+
+.mb-faq-heading {
+  max-width: 680px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.mb-faq-heading h2 {
+  margin: 10px 0 15px;
+  color: #003e59;
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.mb-faq-heading p {
+  margin: 0;
+  color: #71818c;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.mb-faq-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 18px;
+}
+
+.mb-faq-item {
+  border: 1px solid #e1eaf0;
+  border-radius: 16px;
+  background: white;
+  overflow: hidden;
+  box-shadow: 0 5px 20px #003e5906;
+  transition: 0.3s ease;
+}
+
+.mb-faq-item:hover,
+.mb-faq-active {
+  border-color: #ed3548;
+  box-shadow: 0 8px 25px #003e5910;
+}
+
+.mb-faq-question {
+  width: 100%;
+  min-height: 75px;
+  padding: 20px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  border: none;
+  background: transparent;
+  color: #003e59;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mb-faq-question:hover {
+  color: #ed3548;
+}
+
+.mb-faq-arrow {
+  min-width: 28px;
+  color: #ed3548;
+  font-size: 27px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.mb-faq-answer {
+  padding: 0 22px 22px;
+  color: #657987;
+  font-size: 14px;
+  line-height: 1.9;
+  animation: mbFadeUp 0.3s ease;
+}
+
+/* =========================================
+   BOTTOM CTA
+========================================= */
+
+.mb-bottom {
+  padding: 85px 0;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 85% 30%, #087da7 0%, transparent 35%),
+    linear-gradient(120deg, #001e35, #003e59);
+}
+
+.mb-bottom-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  position: relative;
+  z-index: 1;
+}
+
+.mb-bottom-content > div:first-child {
+  max-width: 700px;
+}
+
+.mb-bottom-content .mb-eyebrow {
+  color: #ff8791;
+}
+
+.mb-bottom-content h2 {
+  margin: 12px 0 18px;
+  color: white;
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+.mb-bottom-content p {
+  margin: 0 0 25px;
+  color: #e0edf3;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.mb-bottom-logo {
+  width: 190px;
+  height: 190px;
+  min-width: 190px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #ffffff45;
+  border-radius: 50%;
+  background: #ffffff12;
+  box-shadow: 0 0 60px #ffffff15;
+  animation: mbFloat 4s ease-in-out infinite;
+}
+
+.mb-bottom-logo span {
+  color: white;
+  font-size: 75px;
+  font-weight: 900;
+  letter-spacing: -5px;
+}
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes mbFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes mbFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes mbFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .mb-container {
+    width: 90%;
+  }
+
+  .mb-hero-inner {
+    gap: 30px;
+  }
+
+  .mb-columns {
+    gap: 35px;
+  }
+
+  .mb-phone-art {
+    width: 250px;
+    min-height: 360px;
+  }
+
+  .mb-games-art {
+    min-height: 380px;
+  }
+
+  .mb-faq-columns {
+    gap: 14px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+  .mb-hero {
+    min-height: auto;
+  }
+
+  .mb-hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 55px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  .mb-hero-card {
+    margin: 0 auto;
+  }
+
+  .mb-columns,
+  .mb-games-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .mb-about,
+  .mb-games,
+  .mb-prizes,
+  .mb-faq {
+    padding: 75px 0;
+  }
+
+  .mb-about-image {
+    order: 1;
+  }
+
+  .mb-about-text {
+    order: 2;
+  }
+
+  .mb-games-text {
+    order: 1;
+  }
+
+  .mb-games-image {
+    order: 2;
+  }
+
+  .mb-prizes-text {
+    order: 1;
+  }
+
+  .mb-prizes-image {
+    order: 2;
+  }
+
+  .mb-about-art {
+    min-height: 340px;
+  }
+
+  .mb-games-art {
+    min-height: 350px;
+  }
+
+  .mb-prizes-art {
+    min-height: 330px;
+  }
+
+  .mb-bottom-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .mb-bottom-logo {
+    width: 140px;
+    height: 140px;
+    min-width: 140px;
+  }
+
+  .mb-bottom-logo span {
+    font-size: 60px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .mb-container {
+    width: 90%;
+  }
+
+  .mb-hero-inner {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .mb-hero-card h1 {
+    font-size: 46px;
+    letter-spacing: -2px;
+  }
+
+  .mb-hero-card p {
+    font-size: 18px;
+  }
+
+  .mb-phone-art {
+    width: 220px;
+    min-height: 320px;
+    padding: 22px 15px;
+  }
+
+  .mb-phone-art > span {
+    font-size: 60px;
+  }
+
+  .mb-phone-art h2 {
+    font-size: 24px;
+  }
+
+  .mb-about-art {
+    min-height: 290px;
+  }
+
+  .mb-about-phone {
+    width: 190px;
+  }
+
+  .mb-question {
+    font-size: 65px;
+    left: 15px;
+  }
+
+  .mb-game-ball {
+    font-size: 45px;
+    right: 15px;
+  }
+
+  .mb-about-text h2,
+  .mb-games-text h2,
+  .mb-prizes-text h2 {
+    font-size: 32px;
+  }
+
+  .mb-about-text p,
+  .mb-prizes-text > p {
+    font-size: 15px;
+  }
+
+  .mb-game-item {
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .mb-game-icon {
+    min-width: 45px;
+    height: 45px;
+    font-size: 22px;
+  }
+
+  .mb-game-item h3 {
+    font-size: 17px;
+  }
+
+  .mb-game-item p {
+    font-size: 13px;
+  }
+
+  .mb-games-art {
+    min-height: 300px;
+    padding: 20px 15px;
+  }
+
+  .mb-games-art > span {
+    font-size: 48px;
+  }
+
+  .mb-games-art-title {
+    padding: 20px;
+  }
+
+  .mb-games-art-title h2 {
+    font-size: 23px;
+  }
+
+  .mb-prizes-art {
+    min-height: 300px;
+  }
+
+  .mb-prize-circle {
+    width: 110px;
+    height: 110px;
+    font-size: 60px;
+  }
+
+  .mb-prize-items {
+    gap: 8px;
+  }
+
+  .mb-prize-items span {
+    min-width: 55px;
+    padding: 12px;
+    font-size: 24px;
+  }
+
+  .mb-prizes-art h2 {
+    font-size: 27px;
+  }
+
+  .mb-prize-tags span {
+    font-size: 12px;
+    padding: 10px 13px;
+  }
+
+  .mb-faq-heading h2 {
+    font-size: 30px;
+  }
+
+  .mb-faq-heading p {
+    font-size: 14px;
+  }
+
+  .mb-faq-question {
+    min-height: 65px;
+    padding: 16px;
+    font-size: 13px;
+  }
+
+  .mb-faq-answer {
+    padding: 0 16px 17px;
+    font-size: 13px;
+  }
+
+  .mb-bottom {
+    padding: 65px 0;
+  }
+
+  .mb-bottom-content h2 {
+    font-size: 30px;
+  }
+
+  .mb-bottom-content p {
+    font-size: 15px;
+  }
+
+  .mb-bottom-logo {
+    width: 110px;
+    height: 110px;
+    min-width: 110px;
+  }
+
+  .mb-bottom-logo span {
+    font-size: 48px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .mobibattle *,
+  .mobibattle *::before,
+  .mobibattle *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -10,14 +10,15 @@
   overflow: hidden;
 }
 
-.tvc * { box-sizing: border-box; }
+.tvc * {
+  box-sizing: border-box;
+}
 
+/* Hero image - no text */
 .tvc__hero {
   min-height: 390px;
-  display: flex;
-  align-items: center;
   background:
-    linear-gradient(90deg, rgba(0,38,58,.94), rgba(0,62,89,.48)),
+    linear-gradient(90deg, rgba(0,38,58,.35), rgba(0,62,89,.12)),
     url("https://www.telecomarmenia.am/img/menu_default.jpg") center/cover no-repeat;
   position: relative;
   overflow: hidden;
@@ -29,66 +30,13 @@
   width: 350px;
   height: 350px;
   right: 8%;
+  top: 20px;
   border: 1px solid rgba(255,255,255,.2);
   border-radius: 50%;
-  box-shadow: 0 0 0 35px rgba(255,255,255,.04),
-              0 0 0 75px rgba(255,255,255,.03);
+  box-shadow:
+    0 0 0 35px rgba(255,255,255,.04),
+    0 0 0 75px rgba(255,255,255,.03);
   animation: tvcOrbit 12s linear infinite;
-}
-
-.tvc__hero-content {
-  width: 1080px;
-  max-width: 100%;
-  padding: 55px 20px;
-  margin: 0 auto;
-  color: white;
-  position: relative;
-  z-index: 1;
-  animation: tvcSlide .9s ease both;
-}
-
-.tvc__hero-label,
-.tvc__eyebrow {
-  color: var(--cyan);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 2px;
-}
-
-.tvc__hero-content h1 {
-  margin: 15px 0;
-  font-size: clamp(45px, 7vw, 76px);
-  color: white;
-  letter-spacing: 2px;
-  animation: tvcTitle 1s ease both;
-}
-
-.tvc__hero-content p {
-  max-width: 500px;
-  line-height: 1.8;
-  font-size: 17px;
-  color: #e1edf1;
-}
-
-.tvc__hero-btn {
-  display: inline-flex;
-  gap: 25px;
-  align-items: center;
-  margin-top: 20px;
-  padding: 15px 24px;
-  border-radius: 30px;
-  background: var(--red);
-  color: white;
-  text-decoration: none;
-  font-weight: 700;
-  transition: .3s;
-  box-shadow: 0 8px 25px rgba(237,53,72,.25);
-}
-
-.tvc__hero-btn:hover {
-  background: #d8243a;
-  transform: translateY(-5px);
-  box-shadow: 0 13px 30px rgba(237,53,72,.4);
 }
 
 .tvc__container {
@@ -149,8 +97,13 @@
   transition: .2s;
 }
 
-.tvc__crumbs a:hover { color: var(--red); }
-.tvc__crumb-current { color: var(--navy); }
+.tvc__crumbs a:hover {
+  color: var(--red);
+}
+
+.tvc__crumb-current {
+  color: var(--navy);
+}
 
 .tvc__layout {
   display: grid;
@@ -177,7 +130,9 @@
   font-size: 17px;
 }
 
-.tvc__plan-group { border-top: 1px solid #e3e9ec; }
+.tvc__plan-group {
+  border-top: 1px solid #e3e9ec;
+}
 
 .tvc__plan-group > button {
   display: flex;
@@ -272,7 +227,16 @@
   animation: tvcSlide .7s ease both;
 }
 
-.tvc__heading { margin-bottom: 25px; }
+.tvc__heading {
+  margin-bottom: 25px;
+}
+
+.tvc__eyebrow {
+  color: var(--cyan);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
 
 .tvc__heading h2 {
   margin: 10px 0 5px;
@@ -304,7 +268,10 @@
   box-shadow: 0 14px 35px rgba(0,62,89,.1);
 }
 
-.tvc__price-label { color: #77868e; font-size: 13px; }
+.tvc__price-label {
+  color: #77868e;
+  font-size: 13px;
+}
 
 .tvc__price {
   margin-top: 8px;
@@ -313,7 +280,10 @@
   font-weight: 800;
 }
 
-.tvc__price small { font-size: 15px; font-weight: 500; }
+.tvc__price small {
+  font-size: 15px;
+  font-weight: 500;
+}
 
 .tvc__discount {
   display: inline-block;
@@ -336,7 +306,9 @@
   animation: tvcPulse 2.5s infinite;
 }
 
-.tvc__section { margin-bottom: 30px; }
+.tvc__section {
+  margin-bottom: 30px;
+}
 
 .tvc__section h3,
 .tvc__tab-content h3 {
@@ -363,7 +335,9 @@
   border-radius: 7px;
 }
 
-.tvc__row span { font-size: 14px; }
+.tvc__row span {
+  font-size: 14px;
+}
 
 .tvc__row strong {
   flex-shrink: 0;
@@ -372,7 +346,10 @@
   white-space: nowrap;
 }
 
-.tvc__row small { font-size: 11px; font-weight: 500; }
+.tvc__row small {
+  font-size: 11px;
+  font-weight: 500;
+}
 
 .tvc__btn {
   display: flex;
@@ -399,8 +376,14 @@
   transform: translateY(-4px);
 }
 
-.tvc__btn span { font-size: 20px; transition: .3s; }
-.tvc__btn:hover span { transform: translateX(7px); }
+.tvc__btn span {
+  font-size: 20px;
+  transition: .3s;
+}
+
+.tvc__btn:hover span {
+  transform: translateX(7px);
+}
 
 .tvc__details {
   border: 1px solid #e8edef;
@@ -493,7 +476,9 @@
   text-decoration: none;
 }
 
-.tvc__foot a:hover { color: var(--red); }
+.tvc__foot a:hover {
+  color: var(--red);
+}
 
 /* Modal */
 
@@ -536,7 +521,10 @@
   transition: .2s;
 }
 
-.tvc__modal-close:hover { transform: rotate(90deg); background: #e5eef0; }
+.tvc__modal-close:hover {
+  transform: rotate(90deg);
+  background: #e5eef0;
+}
 
 .tvc__modal-icon {
   display: grid;
@@ -551,7 +539,10 @@
   animation: tvcPulse 2s infinite;
 }
 
-.tvc__modal h3 { color: var(--navy); font-size: 21px; }
+.tvc__modal h3 {
+  color: var(--navy);
+  font-size: 21px;
+}
 
 .tvc__modal p {
   color: #7b878e;
@@ -571,7 +562,10 @@
   transition: .25s;
 }
 
-.tvc__modal-link:hover { background: #d8253c; transform: translateY(-3px); }
+.tvc__modal-link:hover {
+  background: #d8253c;
+  transform: translateY(-3px);
+}
 
 .tvc__modal-back {
   margin-top: 15px;
@@ -582,38 +576,63 @@
   cursor: pointer;
 }
 
-@keyframes tvcSlide {
-  from { opacity: 0; transform: translateY(25px); }
-  to { opacity: 1; transform: translateY(0); }
-}
+/* Animations */
 
-@keyframes tvcTitle {
-  from { opacity: 0; letter-spacing: 12px; }
-  to { opacity: 1; letter-spacing: 2px; }
+@keyframes tvcSlide {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @keyframes tvcOrbit {
-  to { transform: rotate(360deg); }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 @keyframes tvcFloat {
-  0%,100% { transform: translateY(0); }
-  50% { transform: translateY(-5px); }
+  0%,100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
 }
 
 @keyframes tvcPulse {
-  0%,100% { box-shadow: 0 0 0 0 rgba(127,208,220,.3); }
-  50% { box-shadow: 0 0 0 10px rgba(127,208,220,0); }
+  0%,100% {
+    box-shadow: 0 0 0 0 rgba(127,208,220,.3);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(127,208,220,0);
+  }
 }
 
 @keyframes tvcDrop {
-  from { opacity: 0; transform: translateY(-8px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @keyframes tvcAppear {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 @keyframes tvcFade {
@@ -622,35 +641,91 @@
 }
 
 @keyframes tvcModal {
-  from { opacity: 0; transform: scale(.94) translateY(10px); }
-  to { opacity: 1; transform: scale(1) translateY(0); }
+  from {
+    opacity: 0;
+    transform: scale(.94) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
 }
 
+/* Responsive */
+
 @media (max-width:850px) {
-  .tvc__layout { grid-template-columns: 1fr; gap: 25px; }
-  .tvc__side { position: static; }
-  .tvc__hero { min-height: 300px; }
+  .tvc__layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .tvc__side {
+    position: static;
+  }
+
+  .tvc__hero {
+    min-height: 300px;
+  }
 }
 
 @media (max-width:600px) {
-  .tvc__hero { min-height: 260px; }
-  .tvc__hero-content { padding: 40px 20px 55px; }
-  .tvc__hero-content p { font-size: 14px; }
-  .tvc__cats { grid-template-columns: repeat(2,1fr); }
-  .tvc__cats a { min-height: 65px; font-size: 11px; }
-  .tvc__crumbs { margin: 22px 0; gap: 6px; }
-  .tvc__price-card { padding: 20px; }
-  .tvc__price { font-size: 31px; }
-  .tvc__price-icon { width: 50px; height: 50px; }
-  .tvc__row { align-items: flex-start; gap: 12px; }
-  .tvc__row span { font-size: 12px; }
-  .tvc__row strong { font-size: 16px; }
-  .tvc__tabs button { padding: 14px 12px; }
-  .tvc__tab-content { padding: 20px 15px; }
+  .tvc__hero {
+    min-height: 260px;
+  }
+
+  .tvc__cats {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .tvc__cats a {
+    min-height: 65px;
+    font-size: 11px;
+  }
+
+  .tvc__crumbs {
+    margin: 22px 0;
+    gap: 6px;
+  }
+
+  .tvc__price-card {
+    padding: 20px;
+  }
+
+  .tvc__price {
+    font-size: 31px;
+  }
+
+  .tvc__price-icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .tvc__row {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .tvc__row span {
+    font-size: 12px;
+  }
+
+  .tvc__row strong {
+    font-size: 16px;
+  }
+
+  .tvc__tabs button {
+    padding: 14px 12px;
+  }
+
+  .tvc__tab-content {
+    padding: 20px 15px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .tvc *, .tvc *::before, .tvc *::after {
+  .tvc *,
+  .tvc *::before,
+  .tvc *::after {
     animation: none !important;
     transition: none !important;
     scroll-behavior: auto !important;

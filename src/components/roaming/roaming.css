@@ -1,0 +1,132 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;500;700;800&display=swap");
+
+/* Every roaming style is scoped under .roam / .roam-* so it never
+   collides with the other pages' CSS (the old Roming page uses rm-*). */
+.roam {
+  --roam-navy: #0b3b66;
+  --roam-navy-dark: #06304f;
+  --roam-red: #f0473e;
+  --roam-cyan: #3fd0d8;
+  --roam-text: #0b2a45;
+  --roam-muted: #6a7f92;
+  --roam-line: #dbe3ea;
+  --roam-soft: #f3f5f7;
+  --roam-radius: 18px;
+  --roam-max: 1140px;
+}
+
+.roam {
+  font-family: "Noto Sans Armenian", "Sylfaen", system-ui, sans-serif;
+  background: #fff;
+  color: var(--roam-text);
+  line-height: 1.5;
+  letter-spacing: 0;
+  text-align: left;
+}
+
+.roam *,
+.roam *::before,
+.roam *::after {
+  box-sizing: border-box;
+}
+
+.roam h1,
+.roam h2,
+.roam h3,
+.roam h4 {
+  margin: 0;
+  font-weight: 800;
+  color: inherit;
+}
+
+.roam p {
+  margin: 0;
+}
+
+.roam ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.roam a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.roam-wrap {
+  width: 100%;
+  max-width: var(--roam-max);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.roam-section {
+  padding: 56px 0;
+  scroll-margin-top: 16px;
+}
+
+.roam-section--soft {
+  background: var(--roam-soft);
+}
+
+@media (min-width: 1024px) {
+  .roam-section {
+    padding: 72px 0;
+  }
+}
+
+/* ---------- section heading ---------- */
+.roam-title {
+  margin-bottom: 40px;
+  text-align: center;
+  font-size: clamp(24px, 3.2vw, 34px);
+  line-height: 1.2;
+  color: var(--roam-navy);
+}
+
+.roam-title::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin: 12px auto 0;
+  border-radius: 4px;
+  background: var(--roam-red);
+}
+
+/* ---------- button ---------- */
+.roam-btn {
+  display: inline-block;
+  border: 0;
+  cursor: pointer;
+  padding: 15px 44px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  background: var(--roam-red);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.roam-btn:hover {
+  background: #e23a31;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(240, 71, 62, 0.35);
+}
+
+/* ---------- keyboard focus and selection ---------- */
+.roam a:focus-visible,
+.roam button:focus-visible,
+.roam summary:focus-visible {
+  outline: 3px solid var(--roam-cyan);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.roam ::selection {
+  color: #fff;
+  background: var(--roam-navy);
+}

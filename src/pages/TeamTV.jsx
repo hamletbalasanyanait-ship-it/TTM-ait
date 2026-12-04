@@ -1,252 +1,261 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
 import "./TeamTV.css";
 
-const FEATURES = [
-  { icon: "▶", title: "Catch-Up մինչև 7 օր", text: "Ընտրեք հաղորդումը և դիտեք այն ձեզ հարմար ժամանակ" },
-  { icon: "🎬", title: "Հարուստ տեսադարան", text: "Ֆիլմերի, մուլտֆիլմերի և սերիալների մեծ ընտրանի" },
+/* ====== Տվյալներ (փոխեք ձեր իրականով) ====== */
+const features = [
+  { title: "Catch-Up մինչև 7 օր", text: "Ընտրեք հաղորդումը և դիտեք այն Ձեզ հարմար ժամանակ։" },
+  { title: "Զարմանալի տեսադարան", text: "Ֆիլմերի, մուլտֆիլմերի և սերիալների մեծ ընտրանի։" },
 ];
 
-const STEPS = [
-  { icon: "📺", text: "Ներբեռնի՛ր TeamTV հավելվածը", button: "Ներբեռնել" },
-  { icon: "📱", text: "Գրանցվի՛ր հավելվածում՝ հավաքելով *818#" },
-  { icon: "▶", text: "Դիտի՛ր բազմաթիվ ֆիլմեր և ալիքներ" },
+const steps = [
+  { text: "Ներբեռնի՛ր TeamTV հավելվածը", button: "Ներբեռնել" },
+  { text: "Գրանցվի՛ր հավելվածում՝ հավաքելով", code: "*818#" },
+  { text: "Դիտի՛ր բազմաթիվ ֆիլմեր և ալիքներ" },
 ];
 
-const NEW_INTERFACE = [
+const appBullets = [
+  "Ներբեռնիր և գրանցվիր TeamTV հավելվածում",
+  "Բաժանորդագրվիր հետևյալ սակագնային փաթեթներից որևէ մեկին՝ teamTV Ստարտ, teamTV Ընտանեկան, teamTV Սպորտ",
+  "Վայելիր բազմաթիվ ալիքներ TeamTV-ով",
+];
+
+const newBullets = [
   "Թարմացված դիզայն",
   "Ալիքների ցանկ ըստ ժանրերի և միաժամանակ 2 ալիք դիտելու հնարավորություն",
   "Նախընտրած ֆիլմերի ցանկ ստեղծելու հնարավորություն",
-  "Ծրագրեր փնտրելու հնարավորություն",
+  "Օրագրեր փնտրելու հնարավորություն",
   "Սարքերի կառավարում",
 ];
 
-const CHANNELS_HOME = [
-  "1. Առաջին ալիք", "2. Առաջինի լր. ալիք", "4. Արմենիա TV", "5. Շանթ", "6. ATV",
-  "7. Fast Sports", "8. Կենտրոն", "9. Free News", "11. Բուն TV", "12. Նոր Հայաստան",
-  "13. Հինգերորդ ալիք", "14. 21 TV", "18. Ցայգ TV", "19. Սյունիք TV", "30. Շանթ Պյուրի",
-  "31. Հ2", "32. Երկիր Մեդիա", "33. ABN", "39. Россия 24", "40. CTC International",
-  "41. НТВ Мир", "43. ТВЦ", "44. 5 канал", "48. Рен ТВ", "49. Центральное ТВ",
-  "50. ТВ-3", "51. ТНТ 4", "52. ТНТ International", "62. Киноомикс", "65. Наше Новое Кино",
-  "67. Иллюзион +", "68. Индийское кино", "69. Индия TV", "71. Viju TV 1000", "73. Еврокино",
-  "92. Խաղալիք", "93. Детский мир", "94. СТС Кидс", "97. Капитан Фантастика", "100. Armtoon TV",
-  "106. Discovery channel", "139. Кухня ТВ", "141. Домашний", "143. КВН ТВ", "147. Охотник и рыболов HD",
-  "154. TLC", "157. Լայֆ", "169. РБК", "174. Deutsche Welle", "175. France 24",
-  "177. DW Russian", "187. CGTN HD", "189. Mezzo", "190. Հայ TV", "193. ТНТ Music",
-  "208. КХЛ", "209. MMA-TV", "219. Матч!Планета", "234. 4Y", "235. Vesna",
+const tariffTabs = ["Բջջային", "Բջջային և Smart TV"];
+const tariffs = {
+  "Բջջային": ["teamTV Ստարտ", "teamTV Ընտանեկան", "teamTV Սպորտ"],
+  "Բջջային և Smart TV": ["teamTV Ստարտ", "teamTV Ընտանեկան", "teamTV Սպորտ"],
+};
+
+const channelTabs = ["Տան համար", "Բջջային"];
+const channelPacks = ["80 ալիք", "120 ալիք", "150 ալիք", "200 ալիք"];
+const channels = [
+  "1. Առաջին Ալիք", "2. Առաջինի լր. ալիք", "4. Արմենիա TV", "5. Շանթ",
+  "6. ATV", "7. Fast Sports", "8. Կենտրոն", "9. Free News",
+  "11. Բուն TV", "12. Նոր Հայաստան", "13. Հինգերորդ Ալիք", "14. 21 TV",
+  "31. Հ2", "33. ABN", "39. Россия 24", "40. CTC International",
+  "41. НТВ Мир", "44. 5 канал", "48. Рен ТВ", "50. ТВ-3",
+  "174. Deutsche Welle", "175. France 24", "177. DW Russian", "187. CGTN HD",
 ];
 
-const EXTRA_PACKS = ["120 ալիք", "150 ալիք", "200 ալիք"];
-
-const FAQ_LEFT = [
+const faq = [
   "Ալիքների ցանկը կարո՞ղ է փոփոխվել",
-  "Ինչպե՞ս սկսել օգտվել նոր հեռուստատեսությունից:",
+  "Ինչպե՞ս սկսել օգտվել նոր հեռուստատեսությունից։",
   "Ինչպե՞ս կարող եմ վերականգնել գաղտնաբառս",
-];
-const FAQ_RIGHT = [
-  "Ո՞րտեղ կարող եմ տեսնել հավելյալ ալիքների գնացուցակը",
-  "Ո՞րտեղ կարող եմ ծանոթանալ ալիքների ցանկին",
+  "Որտեղ կարող եմ տեսնել հավելյալ ալիքների գնացուցակը",
+  "Որտեղ կարող եմ ծանոթանալ ալիքների ցանկին",
   "Որտեղի՞ց է հասանելի ծառայությունը",
 ];
 
-function Accordion({ items }) {
-  const [open, setOpen] = useState(null);
+/* ====== Օգնող կոմպոնենտներ ====== */
+function Tabs({ items, value, onChange }) {
   return (
-    <ul className="ttv-acc">
-      {items.map((item, i) => (
-        <li key={item} className="ttv-acc__item">
-          <button
-            className="ttv-acc__btn"
-            onClick={() => setOpen(open === i ? null : i)}
-          >
-            <span>{item}</span>
-            <span className={`ttv-acc__arrow ${open === i ? "is-open" : ""}`}>▾</span>
-          </button>
-          {open === i && (
-            <div className="ttv-acc__body">
-              Տեղեկատվությունը շուտով կավելացվի։
-            </div>
-          )}
-        </li>
+    <div className="tv-tabs" role="tablist">
+      {items.map((t) => (
+        <button
+          key={t}
+          role="tab"
+          aria-selected={t === value}
+          className={t === value ? "on" : ""}
+          onClick={() => onChange(t)}
+        >
+          {t}
+        </button>
       ))}
-    </ul>
-  );
-}
-
-function StoreButtons() {
-  return (
-    <div className="ttv-stores">
-      <a href="#" className="ttv-store">Download on the <b>App Store</b></a>
-      <a href="#" className="ttv-store">GET IT ON <b>Google Play</b></a>
     </div>
   );
 }
 
+function Acc({ title, children, open: startOpen = false, center = false }) {
+  const [open, setOpen] = useState(startOpen);
+  return (
+    <div className={"tv-acc" + (open ? " open" : "")}>
+      <button
+        className={"tv-acc-head" + (center ? " center" : "")}
+        aria-expanded={open}
+        onClick={() => setOpen(!open)}
+      >
+        <span>{title}</span>
+        <i aria-hidden="true" />
+      </button>
+      {open && <div className="tv-acc-body">{children}</div>}
+    </div>
+  );
+}
+
+function StoreBadges() {
+  return (
+    <div className="tv-stores">
+      <a href="#" className="tv-store"><small>Download on the</small>App Store</a>
+      <a href="#" className="tv-store"><small>GET IT ON</small>Google Play</a>
+    </div>
+  );
+}
+
+/* ====== Էջ ====== */
 export default function TeamTV() {
-  const [tariffTab, setTariffTab] = useState("mobile");
-  const [channelTab, setChannelTab] = useState("home");
+  const [tariffTab, setTariffTab] = useState(tariffTabs[0]);
+  const [channelTab, setChannelTab] = useState(channelTabs[0]);
 
   return (
-    <div className="ttv">
+    <div className="tv">
       {/* 1. Hero */}
-      <section className="ttv-hero">
-        <h1 className="ttv-hero__title">
-          <span className="ttv-red">Team</span>
-          <span className="ttv-cyan">TV</span>
-        </h1>
-        <div className="ttv-hero__features">
-          {FEATURES.map((f) => (
-            <div key={f.title} className="ttv-feature">
-              <div className="ttv-feature__icon">{f.icon}</div>
-              <div>
-                <h3>{f.title}</h3>
-                <p>{f.text}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* 2. Registration steps */}
-      <section className="ttv-section">
-        <h2 className="ttv-h2">Ինչպե՞ս գրանցվել հավելվածում</h2>
-        <div className="ttv-steps">
-          {STEPS.map((s, i) => (
-            <div key={i} className="ttv-step">
-              <div className="ttv-step__icon">{s.icon}</div>
-              <p>{i + 1}. {s.text}</p>
-              {s.button && <a href="#" className="ttv-btn">{s.button}</a>}
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* 3. Available for everyone */}
-      <section className="ttv-dark">
-        <div className="ttv-split">
-          <div className="ttv-promo">
-            <div className="ttv-promo__logo">teamTV</div>
-            <div className="ttv-promo__sub">ԱՅԺՄ ՀԱՍԱՆԵԼԻ Է ԲՈԼՈՐԻՆ</div>
-            <div className="ttv-qr">QR</div>
-            <StoreButtons />
-          </div>
-          <div className="ttv-text">
-            <h2>TeamTV-ն հասանելի է բոլորին</h2>
-            <ul>
-              <li>Ներբեռնիր և գրանցվիր TeamTV հավելվածում</li>
-              <li>Բաժանորդագրվիր հետևյալ սակագնային փաթեթներից որևէ մեկին՝ teamTV Ստարտ, teamTV Հանրային, teamTV Սաքս</li>
-              <li>Վայելիր բազմաթիվ ալիքներ TeamTV-ով</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      {/* 4. Tariffs */}
-      <section className="ttv-section">
-        <h2 className="ttv-h2">Սակագնային փաթեթներ</h2>
-        <div className="ttv-tabs">
-          <button
-            className={`ttv-tab ${tariffTab === "mobile" ? "is-active" : ""}`}
-            onClick={() => setTariffTab("mobile")}
-          >
-            <span className="ttv-tab__icon">📺</span> Բջջային
-          </button>
-          <button
-            className={`ttv-tab ${tariffTab === "smart" ? "is-active" : ""}`}
-            onClick={() => setTariffTab("smart")}
-          >
-            <span className="ttv-tab__icon">📱</span> Բջջային և Smart TV
-          </button>
-        </div>
-        <div className="ttv-tariff">
-          <p>teamTV Ստարտ</p>
-          <hr />
-        </div>
-      </section>
-      
-      {/* 5. New interface */}
-      <section className="ttv-dark">
-        <div className="ttv-split">
-          <div className="ttv-video">
-            <div className="ttv-video__play">▶</div>
-            <span>Դիտեք այստեղ՝ YouTube</span>
-          </div>
-          <div className="ttv-text">
-            <h2>Նոր TeamTV ինտերֆեյս</h2>
-            <ul>
-              {NEW_INTERFACE.map((t) => (
-                <li key={t}>{t}</li>
+      <section className="tv-hero">
+        <div className="tv-wrap">
+          <h1 className="tv-big" aria-label="Team TV">
+            <span className="r">Team</span>
+            <span className="t">TV</span>
+          </h1>
+          <div className="tv-hero-row">
+            <ul className="tv-feat">
+              {features.map((f) => (
+                <li key={f.title}>
+                  <span className="tv-ico" aria-hidden="true" />
+                  <div>
+                    <h3>{f.title}</h3>
+                    <p>{f.text}</p>
+                  </div>
+                </li>
               ))}
             </ul>
+            <div className="tv-screen" aria-hidden="true"><span>46</span></div>
           </div>
         </div>
       </section>
 
-      {/* 6. Channel packs */}
-      <section className="ttv-section">
-        <h2 className="ttv-h2">Հեռուստաալիքների փաթեթներ</h2>
-        <div className="ttv-tabs">
-          <button
-            className={`ttv-tab ${channelTab === "home" ? "is-active" : ""}`}
-            onClick={() => setChannelTab("home")}
-          >
-            <span className="ttv-tab__icon">📺</span> Տան համար
-          </button>
-          <button
-            className={`ttv-tab ${channelTab === "mobile" ? "is-active" : ""}`}
-            onClick={() => setChannelTab("mobile")}
-          >
-            <span className="ttv-tab__icon">📱</span> Բջջային
-          </button>
-        </div>
-
-        <h3 className="ttv-count">80 ալիք</h3>
-        <ul className="ttv-channels">
-          {CHANNELS_HOME.map((c) => (
-            <li key={c}>{c}</li>
-          ))}
-        </ul>
-
-        <ul className="ttv-packs">
-          {EXTRA_PACKS.map((p) => (
-            <li key={p}>{p}</li>
-          ))}
-        </ul>
-      </section>
-
-      {/* 7. Leave a request */}
-      <section className="ttv-dark ttv-cta">
-        <h2>Թողնել հայտ</h2>
-        <p>Ստուգի՛ր տան ինտերնետի մաքսիմալ արագությունը քո հասցեում՝ թողնելով օնլայն հայտ:</p>
-        <Link to="/login" className="ttv-btn ttv-btn--white">Ուղարկել</Link>
-      </section>
-      
-      {/* 8. Mobile apps */}
-      <section className="ttv-section ttv-apps">
-        <h2 className="ttv-h2 ttv-h2--light">Դիտիր TV նաև շարժական կապով</h2>
-        <div className="ttv-apps__row">
-          <div className="ttv-apps__left">
-            <p>Ներբեռնիր և փորձիր նոր teamTV</p>
-            <div className="ttv-apps__box">
-              <div className="ttv-apps__icon">teamTV</div>
-              <div>
-                <a href="#" className="ttv-store">Download on the <b>App Store</b></a>
-                <div className="ttv-rating">★★★★☆ 3.8</div>
-                <a href="#" className="ttv-store">GET IT ON <b>Google Play</b></a>
-                <div className="ttv-rating">★★★★☆ 3.7</div>
+      {/* 2. Շարժական կապ */}
+      <section className="tv-sec">
+        <div className="tv-wrap">
+          <h2 className="tv-h tv-light">Դիտիր TV նաև շարժական կապով</h2>
+          <div className="tv-split">
+            <div>
+              <p className="tv-lead">Ներբեռնիր և փորձիր նոր teamTV</p>
+              <div className="tv-app">
+                <div className="tv-appicon">team<b>TV</b></div>
+                <div className="tv-app-col">
+                  <a href="#" className="tv-store"><small>Download on the</small>App Store</a>
+                  <div className="tv-stars">★★★★☆ <em>3.8</em></div>
+                  <a href="#" className="tv-store"><small>GET IT ON</small>Google Play</a>
+                  <div className="tv-stars">★★★★☆ <em>3.7</em></div>
+                </div>
               </div>
             </div>
+            <div className="tv-phones" aria-hidden="true">
+              <div className="tv-phone" /><div className="tv-phone" /><div className="tv-phone" />
+            </div>
           </div>
-          <div className="ttv-apps__phones">📱 📱 📱</div>
         </div>
       </section>
 
-      {/* 9. FAQ */}
-      <section className="ttv-section">
-        <h2 className="ttv-h2 ttv-h2--thin">Օգտակար տեղեկատվություն</h2>
-        <div className="ttv-faq">
-          <Accordion items={FAQ_LEFT} />
-          <Accordion items={FAQ_RIGHT} />
+      {/* 3. Ինչպե՞ս գրանցվել */}
+      <section className="tv-sec">
+        <div className="tv-wrap">
+          <h2 className="tv-h">Ինչպե՞ս գրանցվել հավելվածում</h2>
+          <div className="tv-steps">
+            {steps.map((s, i) => (
+              <div className="tv-step" key={i}>
+                <div className="tv-step-ico" aria-hidden="true">{i === 0 ? "teamTV" : i === 1 ? "👤" : "▶"}</div>
+                <p>
+                  {i + 1}. {s.text} {s.code && <u>{s.code}</u>}
+                </p>
+                {s.button && <a href="#" className="tv-pill">{s.button}</a>}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 4. Հասանելի է բոլորին */}
+      <section className="tv-dark">
+        <div className="tv-wrap tv-split">
+          <div className="tv-banner">
+            <div className="tv-banner-logo">team<b>TV</b></div>
+            <p>ԱՅԺՄ ՀԱՍԱՆԵԼԻ Է ԲՈԼՈՐԻՆ</p>
+            <div className="tv-qr" aria-hidden="true" />
+            <StoreBadges />
+          </div>
+          <div>
+            <h2 className="tv-h left">TeamTV-ն հասանելի է բոլորին</h2>
+            <ul className="tv-list">
+              {appBullets.map((b) => <li key={b}>{b}</li>)}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* 5. Սակագնային փաթեթներ */}
+      <section className="tv-sec">
+        <div className="tv-wrap tv-mid">
+          <h2 className="tv-h">Սակագնային փաթեթներ</h2>
+          <Tabs items={tariffTabs} value={tariffTab} onChange={setTariffTab} />
+          {tariffs[tariffTab].map((name) => (
+            <Acc key={tariffTab + name} title={name} center>
+              <p>Փաթեթի նկարագրությունը և գինը՝ — դր./ամիս</p>
+            </Acc>
+          ))}
+        </div>
+      </section>
+
+      {/* 6. Նոր ինտերֆեյս */}
+      <section className="tv-dark">
+        <div className="tv-wrap tv-split">
+          <div className="tv-video" aria-label="Տեսանյութ">
+            <div className="tv-video-title">teamTV ինտերֆեյս</div>
+            <button className="tv-play" aria-label="Նվագարկել" />
+          </div>
+          <div>
+            <h2 className="tv-h left">Նոր TeamTV ինտերֆեյս</h2>
+            <ul className="tv-list">
+              {newBullets.map((b) => <li key={b}>{b}</li>)}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* 7. Հեռուստաալիքների փաթեթներ */}
+      <section className="tv-sec">
+        <div className="tv-wrap tv-mid">
+          <h2 className="tv-h">Հեռուստաալիքների փաթեթներ</h2>
+          <Tabs items={channelTabs} value={channelTab} onChange={setChannelTab} />
+          {channelPacks.map((p, i) => (
+            <Acc key={channelTab + p} title={p} center open={i === 0}>
+              <ul className="tv-channels">
+                {channels.map((c) => <li key={c}>{c}</li>)}
+              </ul>
+            </Acc>
+          ))}
+        </div>
+      </section>
+
+      {/* 8. Թողնել հայտ */}
+      <section className="tv-dark tv-center">
+        <div className="tv-wrap">
+          <h2 className="tv-h">Թողնել հայտ</h2>
+          <p className="tv-lead light">
+            Ստուգի՛ր տան ինտերնետի մաքսիմալ արագությունը քո հասցեում՝
+            թողնելով օնլայն հայտ։
+          </p>
+          <a href="#" className="tv-pill white">Ուղարկել</a>
+        </div>
+      </section>
+
+      {/* 9. Օգտակար տեղեկատվություն */}
+      <section className="tv-sec tv-faq">
+        <div className="tv-wrap">
+          <h2 className="tv-h">Օգտակար տեղեկատվություն</h2>
+          <div className="tv-faq-grid">
+            {faq.map((q) => (
+              <Acc key={q} title={q}>
+                <p>Այստեղ գրեք պատասխանը։</p>
+              </Acc>
+            ))}
+          </div>
         </div>
       </section>
     </div>

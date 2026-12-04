@@ -1,7 +1,6 @@
-
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import "../FixedPhone.css";
+import "./FixedPhone.css";
 
 const cats = [
   { label: "Բջջային կապ", to: "/tariffs/mobile", icon: "▯" },
@@ -94,7 +93,6 @@ export default function FixedPhone() {
 
   return (
     <div className="fx">
-
       {/* Hero */}
       <section className="fx__hero">
         <img
@@ -104,7 +102,6 @@ export default function FixedPhone() {
       </section>
 
       <div className="fx__container">
-
         {/* Categories */}
         <nav className="fx__cats" aria-label="Սակագներ">
           {cats.map((c) => (
@@ -137,9 +134,7 @@ export default function FixedPhone() {
           {plans.map((p) => (
             <article
               key={p.id}
-              className={`fx__card ${
-                p.id === selected ? "is-selected" : ""
-              }`}
+              className={`fx__card ${p.id === selected ? "is-selected" : ""}`}
             >
               <h2>{p.name}</h2>
 
@@ -190,7 +185,6 @@ export default function FixedPhone() {
           <li>Սակագնային պլանը հետվճարային է։</li>
           <li>Հարցերի դեպքում զանգահարեք 100 անվճար համարին։</li>
         </ul>
-
       </div>
     </div>
   );
