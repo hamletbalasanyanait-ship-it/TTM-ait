@@ -36,3 +36,15 @@ export function FlagGe() {
     </svg>
   );
 }
+
+export function FlagUa() {
+  return (
+    <svg {...size}>
+      <rect width="44" height="15" fill="#0057b7" />
+      <rect y="15" width="44" height="15" fill="#ffd700" />
+    </svg>
+  );
+}
+
+// country code -> flag component
+export const flags = { it: FlagIt, ru: FlagRu, ge: FlagGe, ua: FlagUa };
