@@ -57,3 +57,9 @@
   font-size: 20px;
   font-weight: 800;
 }
+
+.roam-pk__card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(63, 208, 216, 0.8);
+  box-shadow: 0 18px 38px rgba(11, 59, 102, 0.14);
+}
