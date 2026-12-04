@@ -21,3 +21,32 @@
   font-size: 18px;
   color: var(--roam-navy);
 }
+
+.roam-faq__q {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  padding: 22px 26px;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+}
+
+.roam-faq__q:hover {
+  color: var(--roam-red);
+}
+
+.roam-faq__q svg {
+  flex: none;
+  color: var(--roam-red);
+  transition: transform 0.3s ease;
+}
+
+.roam-faq__item.is-open .roam-faq__q svg {
+  transform: rotate(180deg);
+}
