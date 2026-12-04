@@ -50,3 +50,23 @@
 .roam-faq__item.is-open .roam-faq__q svg {
   transform: rotate(180deg);
 }
+
+.roam-faq__a {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s ease;
+}
+
+.roam-faq__item.is-open .roam-faq__a {
+  grid-template-rows: 1fr;
+}
+
+.roam-faq__inner {
+  min-height: 0;
+  overflow: hidden;
+  padding: 0 26px;
+}
+
+.roam-faq__item.is-open .roam-faq__inner {
+  padding-bottom: 26px;
+}
