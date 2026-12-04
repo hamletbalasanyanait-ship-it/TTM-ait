@@ -24,6 +24,7 @@ import EShop from "./pages/E-shop";
 import Roming from "./pages/Roming";
 import Koreez from "./pages/Koreez";
 import MobiBattle from "./pages/MobiBattle";
+import SmsInfo from "./pages/SmsInfo";
 
 const Soon = ({ title }) => (
   <h1 style={{ textAlign: "center" }}>{title}</h1>
