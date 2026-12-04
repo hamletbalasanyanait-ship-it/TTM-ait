@@ -67,6 +67,7 @@ export default function App() {
           <Route path="/teamtv" element={<TeamTV />} />
           <Route path="/mobile" element={<Mobile />} />
           <Route path="/offers/geforce" element={<GeForce />} />
+          <Route path="/offers/koreez" element={<Koreez />} />
           <Route path="/tvcosmo" element={<TVCosmo />} />
           <Route path="/roming" element={<Roming />} />
           <Route path="/koreez" element={<Koreez />} />
