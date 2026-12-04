@@ -97,6 +97,11 @@ export default function App() {
           {/* SMS-ինֆո */}
           <Route path="/sms-info" element={<SmsInfo />} />
           <Route path="/business/sms-info" element={<SmsInfo />} />
+
+          {/* Զվարճանք */}
+          <Route path="/entertainment" element={<Entertainment />} />
+          <Route path="/entertainment/:slug" element={<EntertainmentService />} />
+          <Route path="/entertainment/:slug/:id" element={<EntertainmentService />} />
           <Route path="/koreez" element={<Koreez />} />
 
           {/* MobiBattle */}
