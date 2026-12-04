@@ -1,4 +1,3 @@
-
 import { Routes, Route, useLocation } from "react-router-dom";
 import "./App.css";
 
@@ -17,11 +16,6 @@ import ForHome from "./pages/Forhome";
 import TVCombo from "./pages/TVCombo";
 import TVCosmo from "./pages/TVCosmo";
 import TeamTV from "./pages/TeamTV";
-
-<Routes>
-  {/* ձեր մյուս route-երը */}
-  <Route path="/services/teamtv" element={<TeamTV />} />
-</Routes>
 import FixedPhone from "./pages/FixedPhone";
 import Business from "./pages/Business";
 import Conect from "./pages/Conect";
@@ -34,7 +28,7 @@ const Soon = ({ title }) => (
 
 export default function App() {
   const { pathname } = useLocation();
-
+  // the login page has its own logo + footer, so hide the global ones there
   const isLogin = pathname === "/account" || pathname === "/login";
 
   return (
@@ -62,8 +56,6 @@ export default function App() {
           <Route path="/internet/smartphone" element={<ForPhone />} />
           <Route path="/internet/home-kosmo" element={<ForHome />} />
           <Route path="/internet/home-combo" element={<TVCombo />} />
-          <Route path="/internet/computer" element={<Soon title="Internet for computer" />} />
-          <Route path="/internet/5g" element={<Soon title="Team 5G" />} />
 
           {/* Services */}
           <Route path="/services" element={<Soon title="Services" />} />
