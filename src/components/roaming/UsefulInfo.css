@@ -3,3 +3,22 @@
   grid-template-columns: 1fr;
   gap: 20px;
 }
+
+.roam-info__reveal,
+.roam-info__card {
+  height: 100%;
+}
+
+.roam-info__card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 30px 28px 26px;
+  border-radius: var(--roam-radius);
+  color: #fff;
+  background:
+    radial-gradient(60% 90% at 90% 0%, rgba(63, 208, 216, 0.35), transparent 70%),
+    linear-gradient(135deg, var(--roam-navy-dark), var(--roam-navy));
+  box-shadow: 0 14px 30px rgba(6, 48, 79, 0.25);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
