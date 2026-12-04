@@ -1,0 +1,6 @@
+.roam-hero {
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  background: var(--roam-navy);
+}
