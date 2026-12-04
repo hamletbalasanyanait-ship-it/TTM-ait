@@ -29,3 +29,27 @@
 .roam *::after {
   box-sizing: border-box;
 }
+
+.roam h1,
+.roam h2,
+.roam h3,
+.roam h4 {
+  margin: 0;
+  font-weight: 800;
+  color: inherit;
+}
+
+.roam p {
+  margin: 0;
+}
+
+.roam ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.roam a {
+  color: inherit;
+  text-decoration: none;
+}
