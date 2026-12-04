@@ -14,3 +14,18 @@
   --roam-radius: 18px;
   --roam-max: 1140px;
 }
+
+.roam {
+  font-family: "Noto Sans Armenian", "Sylfaen", system-ui, sans-serif;
+  background: #fff;
+  color: var(--roam-text);
+  line-height: 1.5;
+  letter-spacing: 0;
+  text-align: left;
+}
+
+.roam *,
+.roam *::before,
+.roam *::after {
+  box-sizing: border-box;
+}
