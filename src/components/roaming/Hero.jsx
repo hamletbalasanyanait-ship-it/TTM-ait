@@ -1,4 +1,5 @@
 import { hero } from "./data/hero";
+import { IconPlane } from "./Icons";
 import "./Hero.css";
 
 export default function Hero() {
@@ -19,6 +20,9 @@ export default function Hero() {
             <ellipse cx="160" cy="160" rx="52" ry="120" />
             <path d="M40 160h240M62 100h196M62 220h196" />
           </svg>
+          <span className="roam-plane">
+            <IconPlane />
+          </span>
         </div>
       </div>
     </section>
