@@ -1,0 +1,205 @@
+
+/* MOBIBATTLE CUSTOM ILLUSTRATIONS */
+
+.mb-phone-art {
+  width: 280px;
+  min-height: 390px;
+  margin: auto;
+  padding: 30px 20px;
+  border: 9px solid #172c42;
+  border-radius: 38px;
+  background: linear-gradient(145deg, #8b55ff, #2a9cff);
+  box-shadow: 0 25px 50px #00172c80;
+  text-align: center;
+  transform: rotate(5deg);
+}
+
+.mb-phone-top {
+  width: 75px;
+  height: 18px;
+  margin: 0 auto 35px;
+  border-radius: 20px;
+  background: #172c42;
+}
+
+.mb-phone-art > span {
+  font-size: 75px;
+}
+
+.mb-phone-art h2 {
+  font-size: 28px;
+  color: white;
+}
+
+.mb-phone-games {
+  padding: 20px 5px;
+  border-radius: 15px;
+  background: #ffffff30;
+  font-size: 35px;
+}
+
+.mb-phone-art p {
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+}
+
+.mb-about-art {
+  min-height: 330px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #c8e6ff, #f5f7ff);
+}
+
+.mb-about-phone {
+  width: 220px;
+  padding: 20px;
+  border: 9px solid #172c42;
+  border-radius: 30px;
+  background: linear-gradient(140deg, #7044ff, #31b8ed);
+  text-align: center;
+  transform: rotate(-10deg);
+  box-shadow: 0 15px 35px #003e5930;
+}
+
+.mb-about-phone .mb-phone-top {
+  margin-bottom: 20px;
+}
+
+.mb-about-phone > span {
+  font-size: 60px;
+}
+
+.mb-about-phone h3 {
+  color: white;
+}
+
+.mb-app-icons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.mb-app-icons span {
+  padding: 12px;
+  border-radius: 12px;
+  background: #ffffff35;
+  font-size: 25px;
+}
+
+.mb-question {
+  position: absolute;
+  top: 15px;
+  left: 30px;
+  font-size: 100px;
+  color: #7848ff;
+  font-weight: bold;
+}
+
+.mb-game-ball {
+  position: absolute;
+  bottom: 10px;
+  right: 30px;
+  font-size: 65px;
+}
+
+.mb-games-art {
+  min-height: 440px;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  background:
+    radial-gradient(circle at center, #734cff, transparent 65%),
+    linear-gradient(135deg, #ef9ba7, #064c83);
+  text-align: center;
+}
+
+.mb-games-art > span {
+  font-size: 55px;
+  display: inline-block;
+  animation: mbFloat 3s infinite ease-in-out;
+}
+
+.mb-games-art-title {
+  padding: 20px;
+  border-radius: 15px;
+  background: #003e59bb;
+}
+
+.mb-games-art-title h2 {
+  margin: 0;
+  color: white;
+}
+
+.mb-games-art-title p {
+  color: white;
+}
+
+.mb-prizes-art {
+  min-height: 380px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  background: linear-gradient(135deg, #053d64, #ed4956);
+  text-align: center;
+}
+
+.mb-prize-circle {
+  width: 125px;
+  height: 125px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #ffffff25;
+  font-size: 75px;
+  box-shadow: 0 0 35px #ffffff50;
+}
+
+.mb-prize-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.mb-prize-items span {
+  padding: 15px;
+  border-radius: 15px;
+  background: #ffffff25;
+  font-size: 30px;
+}
+
+.mb-prizes-art h2 {
+  color: white;
+  font-size: 38px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .mb-phone-art {
+    width: 230px;
+    min-height: 330px;
+  }
+
+  .mb-about-art {
+    min-height: 280px;
+  }
+
+  .mb-games-art {
+    min-height: 300px;
+  }
+
+  .mb-prizes-art {
+    min-height: 300px;
+  }
+}
