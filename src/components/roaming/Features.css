@@ -39,3 +39,13 @@
   background: var(--roam-navy);
   transform: rotate(-8deg) scale(1.06);
 }
+
+@media (min-width: 768px) {
+  .roam-ft__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .roam-ft__grid > li + li {
+    border-left: 1px solid var(--roam-line);
+  }
+}
