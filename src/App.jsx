@@ -21,6 +21,7 @@ import Business from "./pages/Business";
 import Conect from "./pages/Conect";
 import EShop from "./pages/E-shop";
 import Roming from "./pages/Roming";
+import Faq from "./pages/Faq";
 
 const Soon = ({ title }) => (
   <h1 style={{ textAlign: "center" }}>{title}</h1>
@@ -76,6 +77,13 @@ export default function App() {
           <Route path="/5g" element={<Soon title="Team 5G" />} />
           <Route path="/tvcosmo" element={<TVCosmo />} />
           <Route path="/roming" element={<Roming />} />
+
+          {/* FAQ */}
+          <Route path="/faq" element={<Faq />} />
+          <Route path="/faq/:id" element={<Faq />} />
+          <Route path="/help/faq" element={<Faq />} />
+          <Route path="/help/faq/:id" element={<Faq />} />
+          <Route path="/help" element={<Faq />} />
 
           {/* Login */}
           <Route path="/account" element={<Login />} />
