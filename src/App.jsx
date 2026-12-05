@@ -27,7 +27,9 @@ import MobiBattle from "./pages/MobiBattle";
 import SmsInfo from "./pages/SmsInfo";
 import Roaming from "./pages/Roaming";
 import Entertainment from "./pages/Entertainment";
+import Bonus from "./pages/Bonus";
 import EntertainmentService from "./pages/EntertainmentService";
+
 
 const Soon = ({ title }) => (
   <h1 style={{ textAlign: "center" }}>{title}</h1>
@@ -116,6 +118,9 @@ export default function App() {
           <Route path="/help/faq" element={<Faq />} />
           <Route path="/help/faq/:id" element={<Faq />} />
           <Route path="/help" element={<Faq />} />
+          {/* Team Բոնուս */}
+<Route path="/bonus" element={<Bonus />} />
+<Route path="/offers/bonus" element={<Bonus />} />
 
           {/* Login */}
           <Route path="/account" element={<Login />} />
