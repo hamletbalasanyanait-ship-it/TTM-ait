@@ -1,11 +1,11 @@
 import { Routes, Route, useLocation } from "react-router-dom";
 import "./App.css";
 
-// Components
+
 import Header from "./components/Header/Header";
 import Footer from "./components/Footer/Footer";
 
-// Pages
+
 import Home from "./pages/Home";
 import Mobile from "./pages/Mobile";
 import Internet from "./pages/Internet";
@@ -22,6 +22,8 @@ import Conect from "./pages/Conect";
 import EShop from "./pages/E-shop";
 import Roming from "./pages/Roming";
 import Faq from "./pages/Faq";
+import Koreez from "./pages/Koreez";
+import MobiBattle from "./pages/MobiBattle";
 
 const Soon = ({ title }) => (
   <h1 style={{ textAlign: "center" }}>{title}</h1>
@@ -29,7 +31,7 @@ const Soon = ({ title }) => (
 
 export default function App() {
   const { pathname } = useLocation();
-  // the login page has its own logo + footer, so hide the global ones there
+
   const isLogin = pathname === "/account" || pathname === "/login";
 
   return (
@@ -60,11 +62,21 @@ export default function App() {
 
           {/* Services */}
           <Route path="/services" element={<Soon title="Services" />} />
-          <Route path="/services/payment" element={<Soon title="Վճարում և համալրում" />} />
-          <Route path="/services/entertainment" element={<Soon title="Զվարճանք" />} />
-          <Route path="/services/security" element={<Soon title="Զանգեր և անվտանգություն" />} />
+          <Route
+            path="/services/payment"
+            element={<Soon title="Վճարում և համալրում" />}
+          />
+          <Route
+            path="/services/entertainment"
+            element={<Soon title="Զվարճանք" />}
+          />
+          <Route
+            path="/services/security"
+            element={<Soon title="Զանգեր և անվտանգություն" />}
+          />
           <Route path="/services/fixed" element={<FixedPhone />} />
           <Route path="/services/teamtv" element={<TeamTV />} />
+          <Route path="/services/koreez" element={<Koreez />} />
 
           {/* Other pages */}
           <Route path="/for-phone" element={<ForPhone />} />
@@ -74,9 +86,15 @@ export default function App() {
           <Route path="/teamtv" element={<TeamTV />} />
           <Route path="/mobile" element={<Mobile />} />
           <Route path="/offers/geforce" element={<GeForce />} />
+          <Route path="/offers/koreez" element={<Koreez />} />
           <Route path="/5g" element={<Soon title="Team 5G" />} />
           <Route path="/tvcosmo" element={<TVCosmo />} />
           <Route path="/roming" element={<Roming />} />
+          <Route path="/koreez" element={<Koreez />} />
+
+          {/* MobiBattle */}
+          <Route path="/mobibattle" element={<MobiBattle />} />
+          <Route path="/offers/mobibattle" element={<MobiBattle />} />
 
           {/* FAQ */}
           <Route path="/faq" element={<Faq />} />
