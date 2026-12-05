@@ -1,0 +1,178 @@
+.sms-hero {
+  color: #fff;
+  background: var(--sms-navy);
+}
+
+.sms-hero__inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 32px;
+  min-height: 340px;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.sms-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(60% 90% at 85% 20%, rgba(63, 208, 216, 0.28), transparent 70%),
+    radial-gradient(50% 80% at 5% 100%, rgba(240, 71, 62, 0.22), transparent 70%),
+    linear-gradient(135deg, var(--sms-navy-dark), var(--sms-navy));
+}
+
+.sms-hero h1 {
+  position: relative;
+  margin-bottom: 20px;
+  font-size: clamp(34px, 5.5vw, 56px);
+  line-height: 1.1;
+}
+
+.sms-hero h1::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 5px;
+  margin-top: 16px;
+  border-radius: 5px;
+  background: var(--sms-red);
+}
+
+.sms-hero__text p {
+  max-width: 560px;
+  font-size: clamp(16px, 1.6vw, 19px);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+/* ---------- decorative phone ---------- */
+.sms-hero__art {
+  display: none;
+  justify-content: center;
+}
+
+.sms-phone {
+  position: relative;
+  width: 230px;
+  padding: 14px 12px 18px;
+  border-radius: 34px;
+  background: #0a1f33;
+  border: 2px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35), 0 0 0 8px rgba(255, 255, 255, 0.05);
+  transform: rotate(4deg);
+}
+
+.sms-phone__notch {
+  display: block;
+  width: 70px;
+  height: 6px;
+  margin: 0 auto 12px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.sms-phone__screen {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 250px;
+  padding: 14px 10px;
+  border-radius: 22px;
+  background: #f3f5f7;
+}
+
+.sms-msg {
+  max-width: 88%;
+  padding: 9px 12px;
+  border-radius: 16px;
+  font-size: 12px;
+  line-height: 1.35;
+  animation: sms-pop 0.6s ease both;
+}
+
+.sms-msg--in {
+  align-self: flex-start;
+  color: var(--sms-text);
+  background: #fff;
+  border-bottom-left-radius: 4px;
+  box-shadow: 0 2px 6px rgba(11, 42, 69, 0.12);
+}
+
+.sms-msg--out {
+  align-self: flex-end;
+  color: #fff;
+  background: var(--sms-red);
+  border-bottom-right-radius: 4px;
+}
+
+.sms-msg:nth-child(2) { animation-delay: 0.35s; }
+.sms-msg:nth-child(3) { animation-delay: 0.7s; }
+
+@keyframes sms-pop {
+  from { opacity: 0; transform: translateY(10px) scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (min-width: 768px) {
+  .sms-hero__inner {
+    grid-template-columns: 1.2fr 0.8fr;
+    min-height: 400px;
+  }
+
+  .sms-hero__art {
+    display: flex;
+  }
+}
+
+@media (min-width: 1100px) {
+  .sms-hero__inner {
+    min-height: 440px;
+  }
+
+  .sms-phone {
+    width: 260px;
+  }
+}
+
+/* ---------- decorative rings ---------- */
+.sms-hero__rings {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.sms-hero__rings span {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.sms-hero__rings span:nth-child(1) { width: 320px; height: 320px; right: -80px; top: -110px; }
+.sms-hero__rings span:nth-child(2) { width: 520px; height: 520px; right: -180px; top: -210px; }
+.sms-hero__rings span:nth-child(3) { width: 220px; height: 220px; left: -70px; bottom: -90px; }
+
+.sms-hero__rings span:nth-child(2) {
+  animation: sms-ring 7s ease-in-out infinite;
+}
+
+@keyframes sms-ring {
+  0%, 100% { transform: scale(1); opacity: 0.6; }
+  50% { transform: scale(1.06); opacity: 1; }
+}
+
+@media (max-width: 767px) {
+  .sms-hero__inner {
+    min-height: 260px;
+    padding-top: 36px;
+    padding-bottom: 40px;
+  }
+}
+
+@media (min-width: 768px) {
+  .sms-hero__text p {
+    font-size: 18px;
+  }
+}

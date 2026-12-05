@@ -1,0 +1,162 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;500;700;800&display=swap");
+
+/* Every SMS-info style is scoped under .sms / .sms-* so it never
+   collides with the other pages' CSS. */
+.sms {
+  --sms-navy: #0b3b66;
+  --sms-navy-dark: #06304f;
+  --sms-card: #064a73;
+  --sms-red: #f0473e;
+  --sms-bg: #f3f5f7;
+  --sms-soft: #f3f5f7;
+  --sms-text: #0b2a45;
+  --sms-muted: #6a7f92;
+  --sms-cyan: #3fd0d8;
+  --sms-line: #dbe3ea;
+  --sms-radius: 18px;
+  --sms-max: 1140px;
+}
+
+.sms {
+  font-family: "Noto Sans Armenian", "Sylfaen", system-ui, sans-serif;
+  background: #fff;
+  color: var(--sms-text);
+  line-height: 1.5;
+  letter-spacing: 0;
+  text-align: left;
+}
+
+.sms *,
+.sms *::before,
+.sms *::after {
+  box-sizing: border-box;
+}
+
+.sms h1,
+.sms h2,
+.sms h3 {
+  margin: 0;
+  font-weight: 800;
+  color: inherit;
+}
+
+.sms p {
+  margin: 0;
+}
+
+.sms ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sms a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.sms-wrap {
+  width: 100%;
+  max-width: var(--sms-max);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sms-section {
+  padding: 56px 0;
+  scroll-margin-top: 16px;
+}
+
+/* ---------- section heading ---------- */
+.sms-title {
+  position: relative;
+  margin-bottom: 40px;
+  text-align: center;
+  font-size: clamp(24px, 3.2vw, 34px);
+  line-height: 1.2;
+  color: var(--sms-navy);
+}
+
+.sms-title::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin: 12px auto 0;
+  border-radius: 4px;
+  background: var(--sms-red);
+}
+
+/* ---------- button ---------- */
+.sms-btn {
+  display: inline-block;
+  border: 0;
+  cursor: pointer;
+  padding: 15px 44px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  background: var(--sms-red);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.sms-btn:hover {
+  background: #e23a31;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(240, 71, 62, 0.35);
+}
+
+/* ---------- keyboard focus ---------- */
+.sms a:focus-visible,
+.sms .sms-btn:focus-visible {
+  outline: 3px solid var(--sms-cyan);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* ---------- reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .sms *,
+  .sms *::before,
+  .sms *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.sms-section--soft {
+  background: var(--sms-soft);
+}
+
+/* wide screens */
+@media (min-width: 1400px) {
+  .sms {
+    --sms-max: 1240px;
+  }
+}
+
+.sms ::selection {
+  color: #fff;
+  background: var(--sms-navy);
+}
+
+@media (min-width: 1024px) {
+  .sms-section {
+    padding: 72px 0;
+  }
+}
+
+@media print {
+  .sms-hero__art,
+  .sms-hero__rings,
+  .sms-join {
+    display: none;
+  }
+
+  .sms-section {
+    padding: 20px 0;
+  }
+}

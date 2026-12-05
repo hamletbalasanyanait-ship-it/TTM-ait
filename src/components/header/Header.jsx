@@ -37,7 +37,7 @@ const navLinks = [
     children: [
       { label: "TeamTV", to: "/services/teamtv" },
       { label: "Վճարում և համալրում", to: "/services/payment" },
-      { label: "Զվարճանք", to: "/services/entertainment" },
+      { label: "Զվարճանք", to: "/entertainment" },
       { label: "Զանգեր և անվտանգություն", to: "/services/calls-security" },
       { label: "Ֆիքսված հեռախոսակապ", to: "/services/fixed" },
     ],
@@ -70,6 +70,7 @@ const navLinks = [
       { label: "MobiBattle", to: "/offers/mobibattle" },
       { label: "GeForce Games", to: "/offers/geforce" },
       { label: "Koreez", to: "/offers/koreez" },
+      { label: "SMS-ինֆո", to: "/sms-info" },
     ],
   },
   {

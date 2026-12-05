@@ -24,6 +24,10 @@ import Roming from "./pages/Roming";
 import Faq from "./pages/Faq";
 import Koreez from "./pages/Koreez";
 import MobiBattle from "./pages/MobiBattle";
+import SmsInfo from "./pages/SmsInfo";
+import Roaming from "./pages/Roaming";
+import Entertainment from "./pages/Entertainment";
+import EntertainmentService from "./pages/EntertainmentService";
 
 const Soon = ({ title }) => (
   <h1 style={{ textAlign: "center" }}>{title}</h1>
@@ -66,10 +70,7 @@ export default function App() {
             path="/services/payment"
             element={<Soon title="Վճարում և համալրում" />}
           />
-          <Route
-            path="/services/entertainment"
-            element={<Soon title="Զվարճանք" />}
-          />
+          <Route path="/services/entertainment" element={<Entertainment />} />
           <Route
             path="/services/security"
             element={<Soon title="Զանգեր և անվտանգություն" />}
@@ -90,6 +91,19 @@ export default function App() {
           <Route path="/5g" element={<Soon title="Team 5G" />} />
           <Route path="/tvcosmo" element={<TVCosmo />} />
           <Route path="/roming" element={<Roming />} />
+
+          {/* Ռոումինգ (full page rebuilt from the original site) */}
+          <Route path="/roaming" element={<Roaming />} />
+          <Route path="/roaming/roaming" element={<Roaming />} />
+
+          {/* SMS-ինֆո */}
+          <Route path="/sms-info" element={<SmsInfo />} />
+          <Route path="/business/sms-info" element={<SmsInfo />} />
+
+          {/* Զվարճանք */}
+          <Route path="/entertainment" element={<Entertainment />} />
+          <Route path="/entertainment/:slug" element={<EntertainmentService />} />
+          <Route path="/entertainment/:slug/:id" element={<EntertainmentService />} />
           <Route path="/koreez" element={<Koreez />} />
 
           {/* MobiBattle */}
