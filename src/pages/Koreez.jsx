@@ -1,11 +1,11 @@
 import { useState } from "react";
 import "./Koreez.css";
 
-// Nkarnery petq e dnel public/koreez/ papkayum (chi import-i, ayspisov error chi lini)
-const heroImg = "/koreez/hero.png";
-const whatImg = "/koreez/what-is-koreez.png";
-const benefitsImg = "/koreez/benefits.png";
-const safeImg = "/koreez/safe-learning.png";
+// Nkarnery src/pages/assets/ papkayum en
+import heroImg from "./assets/hero.png";
+import whatImg from "./assets/what-is-koreez.png";
+import benefitsImg from "./assets/benefits.png";
+import safeImg from "./assets/safe-learning.png";
 
 const BENEFITS = [
   "Սովորի՛ր քո դասերը՝ ազգային ուսումնական ծրագրի հիման վրա:",
